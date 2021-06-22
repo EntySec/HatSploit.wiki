@@ -7,10 +7,13 @@
     <br>enables you to write, test, and execute exploit code.
 </p>
 
-# Getting Started #
+## Getting Started
 
 - [[Installation]]
 - [[Using HatSploit]]
 
-# HatSploit Development #
+## HatSploit Development
 
+- [[Writing modules]]
+- [[Writing payloads]]
+- [[Writing plugins]]
