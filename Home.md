@@ -11,6 +11,8 @@
 
 - [[Installation]]
 - [[Using HatSploit]]
+- [[Loading plugins]]
+- [[Using modules & payloads]]
 
 ## HatSploit Development
 
