@@ -21,3 +21,7 @@ Before using HatSploit Framework, learn about it here - [[About HatSploit]]
 - [[Writing modules]]
 - [[Writing payloads]]
 - [[Writing plugins]]
+
+## Extra pages
+
+- [[HatSploit FAQ]]
