@@ -1,5 +1,7 @@
 plugin - loadable part of HatSploit, that allows you to add new functions to main interface.
 
+For learning how to write HatSploit plugin: [[ Writing plugin ]]
+
 ## Load plugin
 
 First, we'll try to load first HatSploit fun plugin - `cowsay`.
