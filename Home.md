@@ -6,3 +6,11 @@
     Modular penetration testing platform that 
     <br>enables you to write, test, and execute exploit code.
 </p>
+
+# Getting Started #
+
+- [[Installing]]
+- [[Using HatSploit]]
+
+# HatSploit Development #
+
