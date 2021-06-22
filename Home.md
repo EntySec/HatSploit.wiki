@@ -9,7 +9,7 @@
 
 # Getting Started #
 
-- [[Installing]]
+- [[Installation]]
 - [[Using HatSploit]]
 
 # HatSploit Development #
