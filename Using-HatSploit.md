@@ -57,7 +57,7 @@ HatSploit Tip: Run exec to execute system commands
 HatSploit has a various commands for interacting with its function. Type `help` for list of commands. After getting a list of commands, you will see description for each of them.
 
 ```
-..snip..
+...
 
 (hsf)> help
  
@@ -71,5 +71,5 @@ Core Commands:
     search     Search payloads, modules and plugins.    
     show       Show specified information.
 
-..snip..
+...
 ```
