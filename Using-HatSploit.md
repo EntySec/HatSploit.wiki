@@ -1,6 +1,4 @@
-So, the main question is - How to start working with HatSploit?
-
-We have an answer, this guide is for learning how to use HatSploit.
+So, the main question is - How to start working with HatSploit? We have an answer, this guide is for learning how to use HatSploit.
 
 ## First run
 
@@ -52,4 +50,26 @@ After all this setup steps completed, the main HatSploit interface appears.
 HatSploit Tip: Run exec to execute system commands
  
 (hsf)> 
+```
+
+## Using HatSploit commands
+
+HatSploit has a various commands for interacting with its function. Type `help` for list of commands. After getting a list of commands, you will see description for each of them.
+
+```
+..snip..
+
+(hsf)> help
+ 
+Core Commands:
+ 
+    Command    Description                              
+    -------    -----------                              
+    clear      Clear terminal window.                   
+    exit       Exit HatSploit Framework.                
+    help       Show available commands.                 
+    search     Search payloads, modules and plugins.    
+    show       Show specified information.
+
+..snip..
 ```
