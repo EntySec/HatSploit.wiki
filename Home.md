@@ -7,6 +7,8 @@
     <br>enables you to write, test, and execute exploit code.
 </p>
 
+Before using HatSploit Framework, learn about it here - [[About HatSploit]]
+
 ## Getting Started
 
 - [[Installation]]
