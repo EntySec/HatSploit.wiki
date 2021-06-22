@@ -9,3 +9,4 @@ If you want to upgrade your knowledge of information security, study new vulnera
 * **Customizable** - You can load plugins to customize HatSploit default functions or add new.
 * **Modular** - HatSploit Framework is full of modules that enables you to exploit custom vulnerabilities.
 * **Fast** - HatSploit Framework optimized for user, it loads modules and plugins as fast as can.
+* **Fresh** - HatSploit contains 0-day vulnerability exploits and all latest exploits, for example from 2018 till 2021.
