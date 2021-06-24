@@ -1,0 +1,65 @@
+What is a HatSploit plugin? - [[Loading plugins]]
+
+## Writing first plugin
+
+So, its pretty easy to start writing HatSploit plugin. First you need to know that stdalone plugins placed in `hatsploit/plugins`, but if you do not want to make it stdalone, you can write your own plugins database and connect it in HatSploit. (Learn about - [[Databases management]])
+
+## Plugin template
+
+```python
+#!/usr/bin/env python3
+
+#
+# This plugin requires HatSploit: https://hatsploit.netlify.app
+# Current source: https://github.com/EntySec/HatSploit
+#
+
+from hatsploit.plugin import Plugin
+
+
+class HatSploitPlugin(Plugin):
+    details = {
+        'Name': "",
+        'Authors': [
+            ''
+        ],
+        'Description': "",
+        'Comments': [
+            ''
+        ]
+    }
+
+    commands = { # add new command
+        '': { # new command category
+            '': { # new command name
+                'Description': "",
+                'Usage': "",
+                'MinArgs': 1
+            }
+        }
+    }
+
+    def run(self):
+        # do something on loading stage
+```
+
+You can remove `commands` section if you do not want your plugin to bring new commands to HatSploit main interface.
+
+## About `commands`
+
+If you want your plugin to add new command(s) then you should name your command like the function that will be executed after command entered. For example:
+
+```python
+commands = {
+    'First Commands': {
+        'hello': {
+            'Description': "Print Hello, world!",
+            'Usage': "Usage: hello",
+            'MinArgs': 1
+        }
+    }
+}
+
+def hello(self):
+    print("Hello, world!")
+```
