@@ -1,9 +1,6 @@
 * module - usable part of HatSploit Framework that can be anything from just auxiliary scanner to exploit.
-* payload - something that should be sent to target after exploitation, payloads used with modules through `PAYLOAD` option.
 
 For learning how to write HatSploit module: [[Writing modules]]
-
-For learning how to write HatSploit payload: [[Writing payloads]]
 
 ## Using modules
 
