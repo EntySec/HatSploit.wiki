@@ -14,7 +14,8 @@ Before using HatSploit Framework, learn about it here - [[About HatSploit]]
 - [[Installation]]
 - [[Using HatSploit]]
 - [[Loading plugins]]
-- [[Using modules & payloads]]
+- [[Using modules]]
+- [[HatSploit payloads]]
 
 ## HatSploit Development
 
