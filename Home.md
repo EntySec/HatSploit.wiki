@@ -19,6 +19,7 @@ Before using HatSploit Framework, learn about it here - [[About HatSploit]]
 
 ## HatSploit Development
 
+- [[Databases management]]
 - [[Writing modules]]
 - [[Writing payloads]]
 - [[Writing plugins]]
