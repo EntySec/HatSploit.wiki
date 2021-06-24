@@ -17,6 +17,11 @@ Before using HatSploit Framework, learn about it here - [[About HatSploit]]
 - [[Using modules]]
 - [[HatSploit payloads]]
 
+## HatSploit in the Wild
+
+- [[Usage of RCE modules]]
+- [[Sessions management]]
+
 ## HatSploit Development
 
 - [[Databases management]]
