@@ -1,6 +1,6 @@
-plugin - loadable part of HatSploit, that allows you to add new functions to main interface.
+* plugin - loadable part of HatSploit, that allows you to add new functions to main interface.
 
-For learning how to write HatSploit plugin: [[ Writing plugins ]]
+For learning how to write HatSploit plugin: [[Writing plugins]]
 
 ## Load plugin
 
