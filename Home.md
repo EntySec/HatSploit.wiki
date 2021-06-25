@@ -28,7 +28,3 @@ Before using HatSploit Framework, learn about it here - [About HatSploit](https:
 - [[Writing Modules]]
 - [[Writing Payloads]]
 - [[Writing Plugins]]
-
-## Extra pages
-
-- [[HatSploit FAQ]]
