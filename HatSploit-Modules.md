@@ -25,6 +25,15 @@ Also, for getting module information, HatSploit uses `info` command. In this gui
 (hsf)> 
 ```
 
+Possible module information can be.
+
+* `Name` - module name.
+* `Module` - module path.
+* `Authors` - module authors.
+* `Description` - module description.
+* `Comments` - module comments. (**optional**)
+* `Risk` - module risk. (low, medium, high)
+
 So, let's use it and scan ports on some target.
 
 ```
