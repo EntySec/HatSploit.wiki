@@ -17,9 +17,13 @@ Before using HatSploit Framework, learn about it here - [About HatSploit](https:
 - [[HatSploit Payloads]]
 - [[HatSploit Plugins]]
 
-## HatSploit in the Wild
+## After Exploitation
 
 - [[Sessions Management]]
+
+## HatSploit in the Wild
+
+- [[Trolling macOS Users]]
 
 ## HatSploit Development
 
