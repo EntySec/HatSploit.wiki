@@ -1,8 +1,8 @@
-For learning how to write HatSploit plugins: [[Writing Plugins]]
-
 ## About Plugins
 
 HatSploit plugins are intended to customise main interface and add new commands to it.
+
+For learning how to write HatSploit plugins: [[Writing Plugins]]
 
 ## Load Plugin
 
