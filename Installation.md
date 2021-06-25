@@ -7,7 +7,7 @@ This is a guide for setting up requirements and installing the HatSploit Framewo
 
 ## Install Python
 
-On most Unix-like operating systems like Linux, python is pre-installed and you do not need to install it manually. For apt-based Unix-like operating systems, you can use these commands to install python3.
+On most Unix-like operating systems like Linux, python is pre-installed, and you do not need to install it manually. For apt-based Unix-like operating systems, you can use these commands to install python3.
 
 ```shell
 apt-get install -y python3 python3-pip
@@ -23,4 +23,4 @@ pip3 install git+https://github.com/EntySec/HatSploit
 
 ## Conclusion
 
-For moving to the next step read [[Using HatSploit]].
+For moving to the next step, read [[Using HatSploit]].
