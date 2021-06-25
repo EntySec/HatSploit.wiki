@@ -1,32 +1,14 @@
 So, the main question is - How to start working with HatSploit? We have an answer, this guide is for learning how to use HatSploit.
 
-## First run
+## First Run
 
-First of all you need to run HatSploit. For this, open your terminal and type `hsf`.
-
-After this you will see the Terms of Service message, accept it and continue.
+First, you need to run HatSploit, for this, open your terminal and type `hsf`. After this you will see the terms of service message, accept it and continue.
 
 ```
-[i] --( The HatSploit Terms of Service )--
-
-The HatSploit Framework is designed purely for good and not evil. 
-
-All HatSploit Framework modules are provided for educational purposes. 
-Adequate defenses can only be built by researching attack techniques available to malicious actors. 
-Using this modules against target systems without prior permission is illegal in most jurisdictions. 
-The authors are not liable for any damages from misuse of this information or code.
-
-If you are planning on using HatSploit Framework for malicious purposes that are not authorized by the company 
-you are performing assessments for, you are violating the terms of service and license of this Framework. 
-
-By accepting our terms of service, you agree that you will only use this tool for lawful purposes only.
-
 [?] Accept HatSploit Framework Terms of Service? [y/n]
 ```
 
-**NOTE:** Hit `y` to accept and continue.
-
-After this, HatSploit will ask you to build stdalone databases, that means that HatSploit will load all modules, plugins and payloads and will save them to database. Hit `y` to continue.
+After this, HatSploit will ask you to build stdalone databases (for learning about databases, read [[Databases management]]), this means that the HatSploit will load all modules, plugins and payloads and will save them to database.
 
 ```
 [?] Do you want to build and connect stdalone databases? [y/n]
@@ -52,13 +34,11 @@ HatSploit Tip: Run exec to execute system commands
 (hsf)> 
 ```
 
-## Using HatSploit commands
+## Using Commands
 
-HatSploit has a various commands for interacting with its function. Type `help` for list of commands. After getting a list of commands, you will see description for each of them.
+HatSploit has various commands for interacting with its function, you can type `help` for getting list of these commands. After doing this, you will see a description for each of them.
 
 ```
-...
-
 (hsf)> help
  
 Core Commands:
@@ -70,6 +50,8 @@ Core Commands:
     help       Show available commands.                 
     search     Search payloads, modules and plugins.    
     show       Show specified information.
-
-...
 ```
+
+## Conclusion
+
+Next step is about using HatSploit modules, plugins and payloads, read about this here - [[Using Modules]], [[Loading Plugins]] and [[HatSploit Payloads]].
