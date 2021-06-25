@@ -8,7 +8,7 @@ First, you need to run HatSploit, for this, open your terminal and type `hsf`. A
 [?] Accept HatSploit Framework Terms of Service? [y/n]
 ```
 
-After this, HatSploit will ask you to build stdalone databases (for learning about databases, read [[Databases management]]), this means that the HatSploit will load all modules, plugins and payloads and will save them to database.
+After this, HatSploit will ask you to build stdalone databases (for learning about databases, read [[Databases Management]]), this means that the HatSploit will load all modules, plugins and payloads and will save them to database.
 
 ```
 [?] Do you want to build and connect stdalone databases? [y/n]
