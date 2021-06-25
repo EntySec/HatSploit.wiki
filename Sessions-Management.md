@@ -91,4 +91,5 @@ sessions = Sessions()
 session = sessions.get_session('shell', 'unix', 0)
 
 session.send_command("reboot")
+session.close()
 ```
