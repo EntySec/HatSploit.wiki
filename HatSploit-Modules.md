@@ -41,7 +41,7 @@ So, let's use it and scan ports on some target.
 (hsf: auxiliary: Port Scanner)>
 ```
 
-For showing module options, you should use `show options`.
+For getting a list of module options, you can use `show options`.
 
 ```
 (hsf: auxiliary: Port Scanner)> show options
