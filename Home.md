@@ -13,21 +13,21 @@ Before using HatSploit Framework, learn about it here - [[About HatSploit]]
 
 - [[Installation]]
 - [[Using HatSploit]]
-- [[Loading plugins]]
-- [[Using modules]]
-- [[HatSploit payloads]]
+- [[HatSploit Modules]]
+- [[HatSploit Payloads]]
+- [[HatSploit Plugins]]
 
 ## HatSploit in the Wild
 
-- [[Usage of RCE modules]]
-- [[Sessions management]]
+- [[Usage of RCE Modules]]
+- [[Sessions Management]]
 
 ## HatSploit Development
 
-- [[Databases management]]
-- [[Writing modules]]
-- [[Writing payloads]]
-- [[Writing plugins]]
+- [[Databases Management]]
+- [[Writing Modules]]
+- [[Writing Payloads]]
+- [[Writing Plugins]]
 
 ## Extra pages
 
