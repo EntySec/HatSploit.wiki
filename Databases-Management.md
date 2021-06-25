@@ -21,12 +21,16 @@ Usage: modules_db <option> [arguments]
 
 For getting a list of modules databases, use `modules_db -l`.
 
-``` 
+```
+(hsf)> modules_db -l
+
 Connected Modules Databases:
  
     Number    Name                Path                                                                            
     ------    ----                ----                                                                            
     0         stdalone_modules    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/stdalone_modules.json
+
+(hsf)>
 ```
 
 ### Disconnecting Modules Database
@@ -43,8 +47,16 @@ To build a modules database, you should use `modules_db -b <path> <output_path>`
 
 ```
 (hsf)> modules_db -b /Users/enty8080/modules /Users/enty8080/modules.json
-[*] Generating database from /Users/enty8080/modules...
-[+] Generated database saved to /Users/enty8080/modules.json!
+(hsf)> modules_db -c my_modules /Users/enty8080/modules.json
+(hsf)> modules_db -l
+
+Connected Modules Databases:
+
+    Number    Name                Path                                                                            
+    ------    ----                ----                                                                            
+    0         stdalone_modules    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/stdalone_modules.json
+    1         my_modules          /Users/enty8080/modules.json
+
 (hsf)>
 ```
 
@@ -65,12 +77,16 @@ Usage: payloads_db <option> [arguments]
 
 For getting a list of payloads databases, use `payloads_db -l`.
 
-``` 
+```
+(hsf)> payloads_db -l
+
 Connected Payloads Databases:
  
     Number    Name                 Path                                                                            
     ------    ----                 ----                                                                            
     0         stdalone_payloads    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/stdalone_payloads.json
+
+(hsf)>
 ```
 
 ### Disconnecting Payloads Database
@@ -87,8 +103,16 @@ To build a payloads database, you should use `payloads_db -b <path> <output_path
 
 ```
 (hsf)> payloads_db -b /Users/enty8080/payloads /Users/enty8080/payloads.json
-[*] Generating database from /Users/enty8080/payloads...
-[+] Generated database saved to /Users/enty8080/payloads.json!
+(hsf)> payloads_db -c my_payloads /Users/enty8080/payloads.json
+(hsf)> payloads_db -l
+
+Connected Payloads Databases:
+
+    Number    Name                 Path                                                                            
+    ------    ----                 ----                                                                            
+    0         stdalone_payloads    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/stdalone_payloads.json
+    1         my_payloads          /Users/enty8080/payloads.json
+
 (hsf)>
 ```
 
@@ -109,12 +133,16 @@ Usage: plugins_db <option> [arguments]
 
 For getting a list of plugins databases, use `plugins_db -l`.
 
-``` 
+```
+(hsf)> plugins_db -l
+
 Connected Plugins Databases:
  
     Number    Name                Path                                                                            
     ------    ----                ----                                                                            
     0         stdalone_plugins    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/stdalone_plugins.json
+
+(hsf)>
 ```
 
 ### Disconnecting Plugins Database
@@ -131,7 +159,15 @@ To build a plugins database, you should use `plugins_db -b <path> <output_path>`
 
 ```
 (hsf)> plugins_db -b /Users/enty8080/plugins /Users/enty8080/plugins.json
-[*] Generating database from /Users/enty8080/plugins...
-[+] Generated database saved to /Users/enty8080/plugins.json!
+(hsf)> plugins_db -c my_plugins /Users/enty8080/plugins.json
+(hsf)> plugins_db -l
+
+Connected Plugins Databases:
+
+    Number    Name                Path                                                                            
+    ------    ----                ----                                                                            
+    0         stdalone_plugins    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/stdalone_plugins.json
+    1         my_plugins          /Users/enty8080/plugins.json
+
 (hsf)>
 ```
