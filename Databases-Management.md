@@ -40,3 +40,11 @@ To connect specified modules database, use `modules_db -c <name> <path>`
 ### Building Modules Database
 
 To build a modules database, you should use `modules_db -b <path> <output_path>`, where `<path>` is the path to the directory containing your modules (like `hatsploit/modules`) and `<output_path>` is the path output generated module to.
+
+```
+(hsf)> modules_db -b /Users/enty8080/modules /Users/enty8080/modules.json
+[*] Generating database from /Users/enty8080/modules...
+[+] Generated database saved to /Users/enty8080/modules.json!
+(hsf)>
+```
+
