@@ -7,7 +7,7 @@
     <br>enables you to write, test, and execute exploit code.
 </p>
 
-Before using HatSploit Framework, learn about it here - [[About HatSploit]]
+Before using HatSploit Framework, learn about it here - [About HatSploit](https://hatsploit.netlify.app)
 
 ## Getting Started
 
