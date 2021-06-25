@@ -1,5 +1,9 @@
 For learning how to write HatSploit plugins: [[Writing Plugins]]
 
+## About Plugins
+
+HatSploit plugins are intended to customise main interface and add new commands to it.
+
 ## Load Plugin
 
 First, we'll try to load the first HatSploit fun plugin - `cowsay`. For this purpose, HatSploit has its own `load` command with pretty simple usage.
