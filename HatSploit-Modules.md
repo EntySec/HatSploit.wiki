@@ -1,26 +1,18 @@
-* module - usable part of HatSploit Framework that can be anything from just auxiliary scanner to exploit.
-
 For learning how to write HatSploit module: [[Writing modules]]
 
-## Using modules
+## Using Modules
 
-For using modules HatSploit has its own command with pretty simple usage.
+For using modules, HatSploit has its own `use` command with pretty simple usage.
 
 ```
-...
-
 (hsf)> use
 Usage: use <module>
 (hfs)>
-
-...
 ```
 
-Also for getting module information HatSploit uses `info` command. In this guide we will use `auxiliary/multi/scanner/port_scanner` module as an example.
+Also, for getting module information, HatSploit uses `info` command. In this guide, we will use `auxiliary/multi/scanner/port_scanner` module as an example.
 
 ```
-...
-
 (hsf)> info auxiliary/multi/scanner/port_scanner
 [i] Module information:
  
@@ -31,26 +23,18 @@ Also for getting module information HatSploit uses `info` command. In this guide
          Risk: low
  
 (hsf)> 
-
-...
 ```
 
 So, let's use it and scan ports on some target.
 
 ```
-...
-
 (hsf)> use auxiliary/multi/scanner/port_scanner
 (hsf: auxiliary: Port Scanner)>
-
-...
 ```
 
-For showing module options you should use `show options`.
+For showing module options, you should use `show options`.
 
 ```
-...
-
 (hsf: auxiliary: Port Scanner)> show options
  
 Module Options (auxiliary/multi/scanner/port_scanner):
@@ -61,19 +45,13 @@ Module Options (auxiliary/multi/scanner/port_scanner):
     RHOST                yes         Remote host.      
  
 (hsf: auxiliary: Port Scanner)> 
-
-...
 ```
 
 Set required options and start scanning.
 
 ```
-...
-
 (hsf: auxiliary: Port Scanner)> run
 [*] Scanning 127.0.0.1...
 [+] 127.0.0.1/65134 - opened
 (hsf: auxiliary: Port Scanner)>
-
-...
 ```
