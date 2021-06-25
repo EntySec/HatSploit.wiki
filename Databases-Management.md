@@ -4,6 +4,12 @@ There are three types of databases in the HatSploit Framework.
 * **3.** Payloads database - database containing information about payloads.
 * **1.** Plugins database - database containing information about plugins.
 
+## Stdalone Databases
+
+HatSploit stdalone databases are databases that contains HatSploit modules, payloads and plugins from this repository (modules - `hatsploit/modules`, payloads - `hatsploit/payloads`, plugins - `hatsploit/plugins`).
+
+HatSploit will ask you to build stdalone databases automatically at startup.
+
 ## Managing Modules Databases
 
 For managing modules databases, HatSploit has `modules_db` command.
