@@ -25,7 +25,7 @@ Also, for getting module information, HatSploit uses `info` command. In this gui
 (hsf)> 
 ```
 
-Possible module information can be.
+Possible module information can contain these sections:
 
 * `Name` - module name.
 * `Module` - module path.
