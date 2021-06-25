@@ -1,17 +1,26 @@
-This is a guide for installing and setting up HatSploit Framework.
+This is a guide for setting up requirements and installing the HatSploit Framework on your system.
 
-## Requirements
+## Basic Requirements
 
-First of all, you need to have Python `>= 3.7` installed on your system.
+* Unix-like operating system is needed for HatSploit Framework.
+* Python version `>= 3.7` should be installed on your operating system.
 
-* Every Linux (Kali Linux recommended) or macOS every version.
-* Python `>= 3.7`
-* Python pip3
+## Install Python
 
-## Installation
+On most Unix-like operating systems like Linux, python is pre-installed and you do not need to install it manually. For apt-based Unix-like operating systems, you can use these commands to install python3.
 
-Run this command to download the HatSploit python installer that will install the HatSploit package.
+```shell
+apt-get install -y python3 python3-pip
+```
+
+## Install HatSploit
+
+This command should be used to install the latest stable release version of HatSploit Framework.
 
 ```shell
 pip3 install git+https://github.com/EntySec/HatSploit
 ```
+
+## Conclusion
+
+For moving to the next step read [[Using HatSploit]].
