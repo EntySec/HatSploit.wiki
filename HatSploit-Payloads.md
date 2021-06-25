@@ -56,4 +56,4 @@ sh: no job control in this shell
 sh-3.2$ 
 ```
 
-Learn about sessions - [[Sessions management]]
+Learn about sessions - [[Sessions Management]]
