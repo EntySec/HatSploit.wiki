@@ -79,17 +79,3 @@ sh-3.2$ whoami
 enty8080
 sh-3.2$ 
 ```
-
-## Sessions API
-
-For managing sessions from modules, you can use `hatsploit.base.sessions` for `hatsploit.base` Python API.
-
-```python3
-from hatsploit.base.sessions import Sessions
-
-sessions = Sessions()
-session = sessions.get_session('shell', 'unix', 0)
-
-session.send_command("reboot")
-session.close()
-```
