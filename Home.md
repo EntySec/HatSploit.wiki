@@ -19,7 +19,6 @@ Before using HatSploit Framework, learn about it here - [[About HatSploit]]
 
 ## HatSploit in the Wild
 
-- [[Usage of RCE Modules]]
 - [[Sessions Management]]
 
 ## HatSploit Development
