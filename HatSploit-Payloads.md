@@ -1,10 +1,8 @@
-* payload - stage that should be sent to target after exploitation, payloads used with modules through `PAYLOAD` option.
-
-For learning how to write HatSploit payload: [[Writing Payloads]]
+For learning how to write HatSploit payloads: [[Writing Payloads]]
 
 ## Using payload
 
-For using payload with module you should not use `use` command or something like this, just use `set PAYLOAD <payload>` if module has `PAYLOAD` options in it (view module options - `show options`).
+For using payload with module, you should not use `use` command or something like this, just do `set PAYLOAD <payload>` if module has `PAYLOAD` option available (get a list of module options - `show options`).
 
 ```
 (hsf)> use exploit/unix/stager/reverse_tcp
@@ -31,9 +29,9 @@ Payload Options (unix/generic/bash_reverse_tcp):
 (hsf: exploit: Reverse TCP Stager)>
 ```
 
-This how looks like module with `PAYLOAD` option.
+As we can see, the module has pre-configured payload in it - `unix/generic/bash_reverse_tcp`. `unix/generic/bash_reverse_tcp` - payload that sends to target after getting a reverse shell.
 
-Example of `unix/generic/bash_reverse_tcp` payload work.
+This how looks like module with `PAYLOAD` option. This means that the `PAYLOAD` option is not just an option, it is a switch that adds more functional to the module.
 
 ```
 (hsf: exploit: Reverse TCP Stager)> run -j
