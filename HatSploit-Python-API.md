@@ -1,0 +1,1 @@
+This page is about HatSploit Python API, API intended for development of modules, payloads and plugins.
