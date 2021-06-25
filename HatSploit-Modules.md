@@ -1,4 +1,4 @@
-For learning how to write HatSploit module: [[Writing modules]]
+For learning how to write HatSploit modules: [[Writing Modules]]
 
 ## Using Modules
 
