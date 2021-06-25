@@ -1,6 +1,6 @@
 So, yeah, HatSploit is not for trolling, but for learning something new from vulnerabilities world. Sometimes we want to enjoy something, and why not at this time?
 
-## How it started
+## How it Started
 
 HatSploit Framework has a payload named `macos/x64/say`, you can see it below.
 
