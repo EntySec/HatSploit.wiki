@@ -4,7 +4,7 @@ For learning how to write HatSploit modules: [[Writing Modules]]
 
 HatSploit modules intended in providing scanners, exploits and other methods of attack, they can be simply used from HatSploit to exploit for example vulnerability in camera, router or some computer system.
 
-For example `exploit/unix/nostromo/remote_code_execution` module exploits vulnerability in Nostromo httpd (nhttpd) or `auxiliary/multi/scanner/port_scanner` module just scans specified host for opened ports.
+For example `exploit/unix/nostromo/remote_code_execution` module exploits vulnerability in Nostromo http server or `auxiliary/multi/scanner/port_scanner` module just scans specified host for opened ports.
 
 ## Use Module
 
@@ -73,4 +73,6 @@ Set required options and start scanning. For running module HatSploit has comman
 
 ## Modules with Payloads
 
-HatSploit module could contain payload, for example to send it to the target after successful exploitation. Learn about payloads and how to use them in modules here - [[HatSploit Payloads]]
+HatSploit module could contain payload, for example to send it to the target after successful exploitation.
+
+Learn about payloads and how to use them in modules here - [[HatSploit Payloads]]
