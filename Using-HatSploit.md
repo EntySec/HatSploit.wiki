@@ -54,7 +54,11 @@ Core Commands:
 
 ## HatSploit Structure
 
-HatSploit is a **modular** framework, so it has ability to use modules, learn about them here - [[HatSploit Modules]]. HatSploit also has payloads, they can be used with modules, learn about them here - [[HatSploit Payloads]]. HatSploit has ability to customize main interface and add new commands, for this we developed plugins mechanism, learn about plugins here - [[HatSploit Plugins]]
+HatSploit is a **modular** framework, so it has ability to use modules, learn about them here - [[HatSploit Modules]].
+
+HatSploit also has payloads, they can be used with modules, learn about them here - [[HatSploit Payloads]].
+
+HatSploit has ability to customize main interface and add new commands, for this we developed plugins mechanism, learn about plugins here - [[HatSploit Plugins]]
 
 ## Conclusion
 
