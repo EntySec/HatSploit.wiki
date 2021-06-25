@@ -4,11 +4,11 @@ There are three types of databases in the HatSploit Framework.
 * **3.** Payloads database - database containing information about payloads.
 * **1.** Plugins database - database containing information about plugins.
 
-## Stdalone Databases
+## Base Databases
 
-HatSploit stdalone databases are databases that contains HatSploit modules, payloads and plugins from this repository (modules - `hatsploit/modules`, payloads - `hatsploit/payloads`, plugins - `hatsploit/plugins`).
+HatSploit base databases are databases that contains HatSploit modules, payloads and plugins from this repository (modules - `hatsploit/modules`, payloads - `hatsploit/payloads`, plugins - `hatsploit/plugins`).
 
-HatSploit will ask you to build stdalone databases automatically at startup.
+HatSploit will ask you to build base databases automatically at startup.
 
 ## Managing Modules Databases
 
@@ -32,9 +32,9 @@ For getting a list of modules databases, use `modules_db -l`.
 
 Connected Modules Databases:
  
-    Number    Name                Path                                                                            
-    ------    ----                ----                                                                            
-    0         stdalone_modules    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/stdalone_modules.json
+    Number    Name       Path                                                                            
+    ------    ----       ----                                                                            
+    0         modules    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/modules.json
 
 (hsf)>
 ```
@@ -58,10 +58,10 @@ To build a modules database, you should use `modules_db -b <path> <output_path>`
 
 Connected Modules Databases:
 
-    Number    Name                Path                                                                            
-    ------    ----                ----                                                                            
-    0         stdalone_modules    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/stdalone_modules.json
-    1         my_modules          /Users/enty8080/modules.json
+    Number    Name           Path                                                                            
+    ------    ----           ----                                                                            
+    0         modules        /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/modules.json
+    1         my_modules     /Users/enty8080/modules.json
 
 (hsf)>
 ```
@@ -88,9 +88,9 @@ For getting a list of payloads databases, use `payloads_db -l`.
 
 Connected Payloads Databases:
  
-    Number    Name                 Path                                                                            
-    ------    ----                 ----                                                                            
-    0         stdalone_payloads    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/stdalone_payloads.json
+    Number    Name        Path                                                                            
+    ------    ----        ----                                                                            
+    0         payloads    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/payloads.json
 
 (hsf)>
 ```
@@ -114,10 +114,10 @@ To build a payloads database, you should use `payloads_db -b <path> <output_path
 
 Connected Payloads Databases:
 
-    Number    Name                 Path                                                                            
-    ------    ----                 ----                                                                            
-    0         stdalone_payloads    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/stdalone_payloads.json
-    1         my_payloads          /Users/enty8080/payloads.json
+    Number    Name           Path                                                                            
+    ------    ----           ----                                                                            
+    0         payloads       /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/payloads.json
+    1         my_payloads    /Users/enty8080/payloads.json
 
 (hsf)>
 ```
@@ -144,9 +144,9 @@ For getting a list of plugins databases, use `plugins_db -l`.
 
 Connected Plugins Databases:
  
-    Number    Name                Path                                                                            
-    ------    ----                ----                                                                            
-    0         stdalone_plugins    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/stdalone_plugins.json
+    Number    Name       Path                                                                            
+    ------    ----       ----                                                                            
+    0         plugins    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/plugins.json
 
 (hsf)>
 ```
@@ -170,10 +170,10 @@ To build a plugins database, you should use `plugins_db -b <path> <output_path>`
 
 Connected Plugins Databases:
 
-    Number    Name                Path                                                                            
-    ------    ----                ----                                                                            
-    0         stdalone_plugins    /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/stdalone_plugins.json
-    1         my_plugins          /Users/enty8080/plugins.json
+    Number    Name          Path                                                                            
+    ------    ----          ----                                                                            
+    0         plugins       /usr/local/lib/python3.9/site-packages/hatsploit/base/../db/plugins.json
+    1         my_plugins    /Users/enty8080/plugins.json
 
 (hsf)>
 ```
