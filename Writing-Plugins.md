@@ -1,10 +1,10 @@
 What is a HatSploit plugin? - [[Loading plugins]]
 
-## Writing first plugin
+## Writing Plugin
 
-So, its pretty easy to start writing HatSploit plugin. First you need to know that stdalone plugins placed in `hatsploit/plugins`, but if you do not want to make it stdalone, you can write your own plugins database and connect it in HatSploit. (Learn about - [[Databases Management]])
+So, it's pretty easy to start writing HatSploit plugin. First you need to know that stdalone plugins placed in `hatsploit/plugins`, but if you do not want to make it stdalone, you can write your own plugins database and connect it in HatSploit. (Learn about databases - [[Databases Management]])
 
-## Plugin template
+## Plugin Template
 
 ```python
 #!/usr/bin/env python3
@@ -14,7 +14,7 @@ So, its pretty easy to start writing HatSploit plugin. First you need to know th
 # Current source: https://github.com/EntySec/HatSploit
 #
 
-from hatsploit.plugin import Plugin
+from hatsploit.base.plugin import Plugin
 
 
 class HatSploitPlugin(Plugin):
@@ -45,9 +45,9 @@ class HatSploitPlugin(Plugin):
 
 You can remove `commands` section if you do not want your plugin to bring new commands to HatSploit main interface.
 
-## About `commands`
+## About Adding Commands
 
-If you want your plugin to add new command(s) then you should name your command like the function that will be executed after command entered. For example:
+If you want your plugin to add new command(s) then you should name your command like the function that will be executed after the command entered.
 
 ```python
 commands = {
