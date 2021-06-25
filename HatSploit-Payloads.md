@@ -1,6 +1,6 @@
 * payload - stage that should be sent to target after exploitation, payloads used with modules through `PAYLOAD` option.
 
-For learning how to write HatSploit payload: [[Writing payloads]]
+For learning how to write HatSploit payload: [[Writing Payloads]]
 
 ## Using payload
 
