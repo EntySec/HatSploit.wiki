@@ -56,7 +56,7 @@ Module Options (auxiliary/multi/scanner/port_scanner):
 (hsf: auxiliary: Port Scanner)> 
 ```
 
-Set required options and start scanning.
+Set required options and start scanning. For running module HatSploit has command `run`, also you can run module in background with `run -j`.
 
 ```
 (hsf: auxiliary: Port Scanner)> run
