@@ -43,6 +43,22 @@ Cowsay Commands:
     cowsay     Ask cow to say message.
 ```
 
+Executing new command `cowsay` with argument `HatSploit is Great` will give us this result.
+
+```
+(hsf)> cowsay 'HatSploit is Great'
+ ____________________
+< HatSploit is Great >
+ --------------------
+         \   ^__^ 
+          \  (oo)\_______
+             (__)\       )\/\
+                 ||----w |
+                 ||     ||
+        
+(hsf)>
+```
+
 ## Unload Plugin
 
 To free space, you can unload loaded plugin, just use `unload` command.
