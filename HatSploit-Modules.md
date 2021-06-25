@@ -1,6 +1,6 @@
 For learning how to write HatSploit modules: [[Writing Modules]]
 
-## Using Modules
+## Use Module
 
 For using modules, HatSploit has its own `use` command with pretty simple usage.
 
