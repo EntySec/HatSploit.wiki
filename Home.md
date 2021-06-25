@@ -23,6 +23,7 @@ Before using HatSploit Framework, learn about it here - [[About HatSploit]]
 
 ## HatSploit Development
 
+- [[HatSploit Python API]]
 - [[Databases Management]]
 - [[Writing Modules]]
 - [[Writing Payloads]]
