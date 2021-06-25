@@ -63,5 +63,5 @@ commands = {
 }
 
 def hello(self):
-    print("Hello, world!")
+    self.output_success("Hello, world!")
 ```
