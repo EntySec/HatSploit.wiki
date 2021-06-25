@@ -1,5 +1,3 @@
-For learning how to write HatSploit payloads: [[Writing Payloads]]
-
 ## About Payloads
 
 HatSploit payloads intended to be sent to the target after successful module execution, if module has ability to send payloads. Payloads has three types - `one_side`, `reverse_tcp` and `bind_tcp`.
@@ -12,6 +10,8 @@ Also, payloads has two categories - `stager` and `single`.
 
 * `stager` - staged payload (executable files should be sent through sent methods).
 * `single` - single payload (just one line command should be sent).
+
+For learning how to write HatSploit payloads: [[Writing Payloads]]
 
 ## Using Payload
 
