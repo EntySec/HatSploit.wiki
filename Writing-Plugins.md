@@ -45,6 +45,8 @@ class HatSploitPlugin(Plugin):
 
 You can remove `commands` section if you do not want your plugin to bring new commands to HatSploit main interface.
 
+`hatsploit.base.plugin` is a part of HatSploit Python API - [[HatSploit Python API]]
+
 ## About Adding Commands
 
 If you want your plugin to add new command(s) then you should name your command like the function that will be executed after the command entered.
