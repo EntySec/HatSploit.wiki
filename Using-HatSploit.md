@@ -2,19 +2,19 @@ So, the main question is - How to start working with HatSploit? We have an answe
 
 ## First Run
 
-First, you need to run HatSploit, for this, open your terminal and type `hsf`. After this you will see the terms of service message, accept it and continue.
+First, you need to run HatSploit, for this, open your terminal and type `hsf`. After this, you will see the terms of service message, accept it, and continue.
 
 ```
 [?] Accept HatSploit Framework Terms of Service? [y/n]
 ```
 
-After this, HatSploit will ask you to build base databases (for learning about databases, read [[Databases Management]]), this means that the HatSploit will load all modules, plugins and payloads and will save them to the base database.
+After this, HatSploit will ask you to build base databases (for learning about databases, read [[Databases Management]]), this means that HatSploit will load all modules, plugins, and payloads and will save them to the base database.
 
 ```
 [?] Do you want to build and connect base databases? [y/n]
 ```
 
-After all this setup steps completed, the main HatSploit interface appears.
+After all these setup steps completed, the main HatSploit interface appears.
 
 ```
 
@@ -36,7 +36,7 @@ HatSploit Tip: Run exec to execute system commands
 
 ## Using Commands
 
-HatSploit has various commands for interacting with its function, you can type `help` for getting list of these commands. After doing this, you will see a description for each of them.
+HatSploit has various commands for interacting with its function, you can type `help` for getting a list of these commands. After doing this, you will see a description for each of them.
 
 ```
 (hsf)> help
@@ -56,7 +56,7 @@ Core Commands:
 
 **HatSploit Modules**
 
-HatSploit is a **modular** framework, so it has ability to use modules, learn about them here - [[HatSploit Modules]].
+HatSploit is a **modular** framework, so it has the ability to use modules, learn about them here - [[HatSploit Modules]].
 
 **HatSploit Payloads**
 
@@ -64,7 +64,7 @@ HatSploit also has payloads, they can be used with modules, learn about them her
 
 **HatSploit Plugins**
 
-HatSploit has ability to customize main interface and add new commands, for this we developed plugins mechanism, learn about plugins here - [[HatSploit Plugins]]
+HatSploit has the ability to customize the main interface and add new commands, for this we developed a plugins mechanism, learn about plugins here - [[HatSploit Plugins]]
 
 ## Conclusion
 
