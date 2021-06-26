@@ -12,7 +12,7 @@ HatSploit will ask you to build base databases automatically at startup.
 
 ## Managing Modules Databases
 
-For managing modules databases, HatSploit has `modules_db` command.
+For managing modules databases, HatSploit has a `modules_db` command.
 
 ```
 Usage: modules_db <option> [arguments]
@@ -68,7 +68,7 @@ Connected Modules Databases:
 
 ## Managing Payloads Databases
 
-For managing payloads databases, HatSploit has `payloads_db` command.
+For managing payloads databases, HatSploit has a `payloads_db` command.
 
 ```
 Usage: payloads_db <option> [arguments]
@@ -124,7 +124,7 @@ Connected Payloads Databases:
 
 ## Managing Plugins Databases
 
-For managing plugins databases, HatSploit has `plugins_db` command.
+For managing plugins databases, HatSploit has a `plugins_db` command.
 
 ```
 Usage: plugins_db <option> [arguments]
