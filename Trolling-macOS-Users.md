@@ -1,4 +1,4 @@
-So, yeah, HatSploit is not for trolling, but for learning something new from vulnerabilities world. Sometimes we want to enjoy something, and why not at this time?
+So, yeah, HatSploit is not for trolling, but for learning something new from the vulnerabilities world. Sometimes we want to enjoy something, and why not at this time?
 
 ## How it Started
 
@@ -91,11 +91,11 @@ mov rsi,rsp
 loadall286
 ```
 
-So why not to use this for trolling?
+So why not use this for trolling?
 
 ## Setting Up
 
-First, we need to configure HatSploit to handle tcp connections, for this we will use `exploit/unix/stager/reverse_tcp`.
+First, we need to configure HatSploit to handle tcp connections, for this, we will use `exploit/unix/stager/reverse_tcp`.
 
 ```
 (hsf)> use exploit/unix/stager/reverse_tcp
@@ -123,7 +123,7 @@ Payload Options (macos/x64/say):
 (hsf: exploit: Reverse TCP Stager)>
 ```
 
-Payload configured to say `Hello, Friend!`, so lets change it to something more funny.
+Payload configured to say `Hello, Friend!`, so let's change it to something more fun.
 
 ```
 (hsf: exploit: Reverse TCP Stager)> set message 'Look behind yourself'
@@ -131,7 +131,7 @@ Payload configured to say `Hello, Friend!`, so lets change it to something more 
 (hsf: exploit: Reverse TCP Stager)>
 ```
 
-Pretty funny, isn't it? Now lets start our module in background `run -j`.
+Pretty funny, isn't it? Now, let's start our module in the background `run -j`.
 
 ```
 (hsf: exploit: Reverse TCP Stager)> run -j
