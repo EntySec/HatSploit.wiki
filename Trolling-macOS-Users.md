@@ -76,7 +76,7 @@ class HatSploitPayload(Payload, HatVenom):
         return payload
 ```
 
-This payload provides macOS x64 Mach-O executable that just says something (funny I think). You can see its assembly code below.
+This payload provides a macOS x64 Mach-O executable that just says something (funny I think). You can see its assembly code below.
 
 ```assembly
 xor rax,rax
