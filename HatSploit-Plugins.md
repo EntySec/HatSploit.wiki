@@ -1,6 +1,6 @@
 ## About Plugins
 
-HatSploit plugins are intended to customise main interface and add new commands to it.
+HatSploit plugins are intended to customize the main interface and add new commands to it.
 
 For learning how to write HatSploit plugins: [[Writing Plugins]]
 
@@ -33,7 +33,7 @@ After loading `cowsay` plugin, this cow will appear.
 (hsf)> help
 ```
 
-Also, after this, new command will be added to the main HatSploit interface.
+Also, after this, the new command will be added to the main HatSploit interface.
 
 ```
 Cowsay Commands:
@@ -43,7 +43,7 @@ Cowsay Commands:
     cowsay     Ask cow to say message.
 ```
 
-Executing new command `cowsay` with argument `HatSploit is Great` will give us this result.
+Executing the new command `cowsay` with the argument `HatSploit is Great` will give us this result.
 
 ```
 (hsf)> cowsay 'HatSploit is Great'
@@ -61,7 +61,7 @@ Executing new command `cowsay` with argument `HatSploit is Great` will give us t
 
 ## Unload Plugin
 
-To free space, you can unload loaded plugin, just use `unload` command.
+To free space, you can unload the loaded plugin, just use the `unload` command.
 
 ```
 (hsf)> unload cowsay
