@@ -1,6 +1,6 @@
 ## About Modules
 
-HatSploit modules can be scanners, exploits and other methods of attack, they can be simply used from HatSploit to exploit for example vulnerability in camera, router or some computer system.
+HatSploit modules can be scanners, exploits, and other methods of attack, they can be simply used from HatSploit to exploit for example vulnerability in a camera, router, or some computer system.
 
 For example, `exploit/unix/nostromo/remote_code_execution` module exploits a vulnerability in Nostromo http server or `auxiliary/multi/scanner/port_scanner` module just scans a specified host for opened ports.
 
@@ -16,7 +16,7 @@ Usage: use <module>
 (hfs)>
 ```
 
-Also, for getting module information, HatSploit uses `info` command. In this guide, we will use `auxiliary/multi/scanner/port_scanner` module as an example.
+Also, to get module information, HatSploit uses the `info` command. In this guide, we will use the `auxiliary/multi/scanner/port_scanner` module as an example.
 
 ```
 (hsf)> info auxiliary/multi/scanner/port_scanner
@@ -47,7 +47,7 @@ So, let's use it and scan ports on some target.
 (hsf: auxiliary: Port Scanner)>
 ```
 
-HatSploit module has options, and they can be set using `set` command. For getting a list of module options, you can use `show options`.
+HatSploit module has options, and they can be set using the `set` command. For getting a list of module options, you can use the `show options` command.
 
 ```
 (hsf: auxiliary: Port Scanner)> show options
@@ -62,7 +62,7 @@ Module Options (auxiliary/multi/scanner/port_scanner):
 (hsf: auxiliary: Port Scanner)> 
 ```
 
-Set required options and start scanning. For running module HatSploit has command `run`, also you can run module in background with `run -j`.
+Set required options and start scanning. For running module HatSploit has the command `run`, also you can run the module in the background with `run -j`.
 
 ```
 (hsf: auxiliary: Port Scanner)> run
