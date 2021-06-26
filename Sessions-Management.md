@@ -1,6 +1,6 @@
 HatSploit sessions are handled connections (reverse shells) saved as images in storage. You can send commands to them, close them or interact with them.
 
-For managing sessions, HatSploit has `sessions` command.
+For managing sessions, HatSploit has a `sessions` command.
 
 ```
 Usage: sessions <option> [arguments]
@@ -11,11 +11,11 @@ Usage: sessions <option> [arguments]
   -c, --close <session_platform> <session_id>     Close specified session.
 ```
 
-Sessions has type, platform and id. Type can be for example `shell` (simple shell connection). Platform can be for example `macos` or `windows` or also `iphoneos`.
+Sessions have a type, platform, and id. Type can be for example `shell` (simple shell connection). Platforms can be for example `macos` or `windows` or also `iphoneos`.
 
 ## Opening Session
 
-You cannot open a session manually, you can just use a module that handles a session after execution, for example `unix/stager/reverse_tcp`.
+You cannot open a session manually, you can just use a module that handles a session after execution, for example, `unix/stager/reverse_tcp`.
 
 ```
 (hsf)> use exploit/unix/stager/reverse_tcp
