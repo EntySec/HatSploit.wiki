@@ -23,6 +23,7 @@ Before using HatSploit Framework, learn about it here - [About HatSploit](https:
 
 ## HatSploit in the Wild
 
+- [[Hacking Windows with Small Command]]
 - [[Trolling macOS Users]]
 
 ## HatSploit Development
