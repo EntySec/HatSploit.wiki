@@ -24,6 +24,7 @@ Before using HatSploit Framework, learn about it here - [About HatSploit](https:
 ## HatSploit in the Wild
 
 - [[Hacking Windows via Small Command]]
+- [[Windows Invoke Message Box]]
 - [[Trolling macOS Users]]
 
 ## HatSploit Development
