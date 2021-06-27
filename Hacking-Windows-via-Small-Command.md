@@ -56,7 +56,7 @@ After this command executed, we will got the session.
 [+] Session 0 opened!
 ```
 
-Let's check that this works correct.
+Let's check that this works correct. I'll spawn interactive connection with session we obtained after payload executed.
 
 ```
 (hsf: exploit: Windows Mshta Reverse HTTP Stager)> sessions -l
