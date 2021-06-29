@@ -106,12 +106,12 @@ First, we need to configure HatSploit to handle tcp connections, for this, we wi
  
 Module Options (exploit/unix/stager/reverse_tcp):
  
-    Option     Value            Required    Description                 
-    ------     -----            --------    -----------                 
-    FOREVER    no               no          Start listener forever.     
-    PAYLOAD    macos/x64/say    yes         Payload to use.             
-    SRVHOST    0.0.0.0          yes         Local host to listen on.    
-    SRVPORT    8888             yes         Local port to listen on.    
+    Option     Value                            Required    Description                 
+    ------     -----                            --------    -----------                 
+    FOREVER    no                               no          Start listener forever.     
+    LHOST      0.0.0.0                          yes         Local host to listen on.    
+    LPORT      8888                             yes         Local port to listen on.    
+    PAYLOAD    unix/generic/bash_reverse_tcp    yes         Payload to use.    
  
  
 Payload Options (macos/x64/say):
