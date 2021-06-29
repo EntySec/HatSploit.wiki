@@ -49,10 +49,10 @@ As you can see, the payload has its own options, they can be set by using the `s
 ```
 Payload Options (unix/generic/bash_reverse_tcp):
  
-    Option    Value            Required    Description    
-    ------    -----            --------    -----------    
-    LHOST     192.168.2.110    yes         Local host.    
-    LPORT     8888             yes         Local port.
+    Option    Value           Required    Description           
+    ------    -----           --------    -----------           
+    CBHOST    192.168.1.95    yes         Connect-back host.    
+    CBPORT    8888            yes         Connect-back port.
 ```
 
 Let's run this module and wait for reverse shell connections after the connection will be accepted, the module will send our configured payload to a target.
