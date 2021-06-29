@@ -73,6 +73,6 @@ Set required options and start scanning. For running module HatSploit has the co
 
 ## Modules with Payloads
 
-HatSploit module could contain a payload, for example, to send it to the target after successful exploitation.
+HatSploit module can contain a payload, for example, to send it to the target after successful exploitation.
 
 Learn about payloads and how to use them in modules here - [[HatSploit Payloads]]
