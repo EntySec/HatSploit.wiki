@@ -21,23 +21,23 @@ For using payload with a module, you should not use the `use` command or somethi
 (hsf)> use exploit/unix/stager/reverse_tcp
 [*] Using default payload unix/generic/bash_reverse_tcp...
 (hsf: exploit: Reverse TCP Stager)> show options
- 
+
 Module Options (exploit/unix/stager/reverse_tcp):
- 
+
     Option     Value                            Required    Description                 
     ------     -----                            --------    -----------                 
     FOREVER    no                               no          Start listener forever.     
+    LHOST      0.0.0.0                          yes         Local host to listen on.    
+    LPORT      8888                             yes         Local port to listen on.    
     PAYLOAD    unix/generic/bash_reverse_tcp    yes         Payload to use.             
-    SRVHOST    0.0.0.0                          yes         Local host to listen on.    
-    SRVPORT    8888                             yes         Local port to listen on.    
  
  
 Payload Options (unix/generic/bash_reverse_tcp):
  
-    Option    Value            Required    Description    
-    ------    -----            --------    -----------    
-    LHOST     192.168.2.110    yes         Local host.    
-    LPORT     8888             yes         Local port.    
+    Option    Value           Required    Description           
+    ------    -----           --------    -----------           
+    CBHOST    192.168.1.95    yes         Connect-back host.    
+    CBPORT    8888            yes         Connect-back port.    
  
 (hsf: exploit: Reverse TCP Stager)>
 ```
