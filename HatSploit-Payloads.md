@@ -8,7 +8,7 @@ HatSploit payloads intended to be sent to the target after successful module exe
 
 Also, payloads have two categories - `stager` and `single`.
 
-* `stager` (staged payload) - executable files should be sent through sent methods, which means that stagers touch the disk.
+* `stager` (staged payload) - executable files should be sent through send methods, which means that stagers touch the disk.
 * `single` (single payload) - just one line command should be sent, which means that singles does not touch the disk.
 
 For learning how to write HatSploit payloads: [[Writing Payloads]]
