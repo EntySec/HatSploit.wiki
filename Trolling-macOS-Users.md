@@ -111,7 +111,7 @@ Module Options (exploit/unix/stager/reverse_tcp):
     FOREVER    no                               no          Start listener forever.     
     LHOST      0.0.0.0                          yes         Local host to listen on.    
     LPORT      8888                             yes         Local port to listen on.    
-    PAYLOAD    unix/generic/bash_reverse_tcp    yes         Payload to use.    
+    PAYLOAD    macos/x64/say                    yes         Payload to use.    
  
  
 Payload Options (macos/x64/say):
