@@ -5,10 +5,9 @@ For managing sessions, HatSploit has a `sessions` command.
 ```
 Usage: sessions <option> [arguments]
 
-  -l, --list [session_platform]                   List all opened sessions
-                                                  [for specified session platform].
-  -i, --interact <session_platform> <session_id>  Interact with specified session.
-  -c, --close <session_platform> <session_id>     Close specified session.
+  -l, --list                   List all opened sessions
+  -i, --interact <session_id>  Interact with specified session.
+  -c, --close <session_id>     Close specified session.
 ```
 
 Sessions have a type, platform, and id. Type can be for example `shell` (simple shell connection). Platforms can be for example `macos` or `windows` or also `iphoneos`.
@@ -30,11 +29,11 @@ You cannot open a session manually, you can just use a module that handles a ses
 [+] Session 0 opened!
 (hsf: exploit: Reverse TCP Stager)> sessions -l
  
-Opened Sessions (unix):
+Opened Sessions:
  
-    ID    Type     Host             Port    
-    --    ----     ----             ----    
-    0     shell    192.168.2.110    8888    
+    ID    Platform    Type     Host            Port    
+    --    --------    ----     ----            ----    
+    0     unix        shell    192.168.1.95    8888
  
 (hsf: exploit: Reverse TCP Stager)> 
 ```
@@ -46,27 +45,27 @@ For getting a list of all opened sessions, you can use `sessions -l`.
 ```
 (hsf: exploit: Reverse TCP Stager)> sessions -l
  
-Opened Sessions (unix):
+Opened Sessions:
  
-    ID    Type     Host             Port    
-    --    ----     ----             ----    
-    0     shell    192.168.2.110    8888    
-    1     shell    192.168.2.110    8888    
-    2     shell    192.168.2.110    8888    
+    ID    Platform    Type     Host            Port    
+    --    --------    ----     ----            ----    
+    0     unix        shell    192.168.1.95    8888    
+    1     unix        shell    192.168.1.95    8888    
+    2     unix        shell    192.168.1.95    8888
  
 (hsf: exploit: Reverse TCP Stager)> 
 ```
 
 ## Closing Session
 
-You can close an opened session just knowing its platform and id. Use `sessions -c <session_platform> <session_id>`.
+You can close an opened session just knowing its platform and id. Use `sessions -c <session_id>`.
 
 ## Interacting with Session
 
-To interact with session, you can use `sessions -i <session_platform> <session_id>`.
+To interact with session, you can use `sessions -i <session_id>`.
 
 ```
-(hsf: exploit: Reverse TCP Stager)> sessions -i unix 0
+(hsf: exploit: Reverse TCP Stager)> sessions -i 0
 [*] Interacting with session 0...
 [+] Interactive connection spawned!
 [i] Type commands below.
