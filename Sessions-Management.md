@@ -31,9 +31,9 @@ You cannot open a session manually, you can just use a module that handles a ses
  
 Opened Sessions:
  
-    ID    Platform    Type     Host            Port    
-    --    --------    ----     ----            ----    
-    0     unix        shell    192.168.1.95    8888
+    ID    Platform    Type     Host            Port    Latitude      Longitude    
+    --    --------    ----     ----            ----    --------      ---------    
+    0     unix        shell    192.168.1.95    8888    [redacted]    [redacted] 
  
 (hsf: exploit: Reverse TCP Stager)> 
 ```
@@ -47,11 +47,11 @@ For getting a list of all opened sessions, you can use `sessions -l`.
  
 Opened Sessions:
  
-    ID    Platform    Type     Host            Port    
-    --    --------    ----     ----            ----    
-    0     unix        shell    192.168.1.95    8888    
-    1     unix        shell    192.168.1.95    8888    
-    2     unix        shell    192.168.1.95    8888
+    ID    Platform    Type     Host            Port    Latitude      Longitude
+    --    --------    ----     ----            ----    --------      ---------
+    0     unix        shell    192.168.1.95    8888    [redacted]    [redacted] 
+    1     unix        shell    192.168.1.95    8888    [redacted]    [redacted] 
+    2     unix        shell    192.168.1.95    8888    [redacted]    [redacted] 
  
 (hsf: exploit: Reverse TCP Stager)> 
 ```
