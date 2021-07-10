@@ -59,9 +59,9 @@ Let's check that this works correctly. I'll spawn an interactive connection with
  
 Opened Sessions:
  
-    ID    Platform    Type     Host            Port    
-    --    --------    ----     ----            ----    
-    0     windows     shell    192.168.1.65    8888    
+    ID    Platform    Type     Host            Port    Latitude      Longitude    
+    --    --------    ----     ----            ----    --------      ---------    
+    0     windows     shell    192.168.1.65    8888    [redacted]    [redacted] 
  
 (hsf: exploit: Windows mshta.exe Reverse HTTP Stager)> sessions -i 0
 [*] Interacting with session 0...
