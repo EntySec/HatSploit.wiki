@@ -1,10 +1,10 @@
-HatSploit has an ability to execute interface commands from given file.
+HatSploit has the ability to execute interface commands from the given file.
 
 ## Writing Script
 
 I'll create `port_scan.hsf` file, it will be a HatSploit script that scans all opened ports on `127.0.0.1`.
 
-```shell
+```assembly
 use auxiliary/multi/scanner/port_scanner
     set rhost 127.0.0.1
 run
