@@ -14,4 +14,4 @@ And after I wrote this simple script, I'll execute it with HatSploit.
 
 > hsf -s script.hsf
 
-**NOTE:** If you do not want to exit after script execution completed, jus use `--no-exit` argument.
+**NOTE:** If you do not want to exit after script execution completed, just use `--no-exit` argument.
