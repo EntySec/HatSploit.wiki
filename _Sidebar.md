@@ -6,3 +6,4 @@
 * [[HatSploit Modules]] Learn about HatSploit modules.
 * [[HatSploit Payloads]] Learn about HatSploit payloads.
 * [[HatSploit Plugins]] Learn about HatSploit plugins.
+* [[HatSploit Script]] Learn about HatSploit script.
