@@ -26,7 +26,6 @@ Before using HatSploit Framework, learn about it here - [About HatSploit](https:
 
 - [[Hacking D-Link DIR-645]]
 - [[Hacking Windows via Small Command]]
-- [[Windows Invoke Message Box]]
 - [[Trolling macOS Users]]
 
 ## HatSploit Development
