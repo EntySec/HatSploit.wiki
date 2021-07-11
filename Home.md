@@ -16,7 +16,7 @@ Before using HatSploit Framework, learn about it here - [About HatSploit](https:
 - [[HatSploit Modules]]
 - [[HatSploit Payloads]]
 - [[HatSploit Plugins]]
-- [[HatSploit Scripts]]
+- [[HatSploit Script]]
 
 ## After Exploitation
 
