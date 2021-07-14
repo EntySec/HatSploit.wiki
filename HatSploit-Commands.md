@@ -2,7 +2,7 @@ This is a HatSploit interface commands reference. Here you can find all commands
 
 ## Core Commands
 
-[[clear]] | [[exit]] | [[help]] | [[search]] | [[show]]
+[clear](#clear) | [[exit]] | [[help]] | [[search]] | [[show]]
 
 ### `clear`
 
