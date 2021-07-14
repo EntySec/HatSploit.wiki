@@ -13,6 +13,7 @@ Before using HatSploit Framework, learn about it here - [About HatSploit](https:
 
 - [[Installation]]
 - [[Using HatSploit]]
+- [[HatSploit Commands]]
 - [[HatSploit Modules]]
 - [[HatSploit Payloads]]
 - [[HatSploit Plugins]]
