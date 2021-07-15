@@ -2,7 +2,7 @@ This is a HatSploit interface commands reference. Here you can find all commands
 
 ## Core Commands
 
-[`clear`](#clear) | [[exit]] | [[help]] | [[search]] | [[show]]
+[`clear`](#clear) | [`exit`](#exit) | [`help`](#help) | [`search`](#search) | [`show`](#show)
 
 ### `clear`
 
@@ -29,4 +29,14 @@ Show available commands.
 
 ```
 Usage: help
+```
+
+### `search`
+
+Search payloads, modules and plugins.
+
+```
+Usage: search [option] [<keyword>]
+
+  -w, --where [payloads|modules|plugins]  Select where search.
 ```
