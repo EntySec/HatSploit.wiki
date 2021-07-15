@@ -1,6 +1,12 @@
 This is a HatSploit interface commands reference. Here you can find all commands, their usages and syntax.
 
 * [Core Commands](#Core-Commands)
+* [Database Commands](#Database-Commands)
+* [Developer Commands](#Developer-Commands)
+* [Jobs Commands](#Jobs-Commands)
+* [Module Commands](#Module-Commands)
+* [Plugin Commands](#Plugin-Commands)
+* [Sessions Commands](#Sessions-Commands)
 
 ## Core Commands
 
