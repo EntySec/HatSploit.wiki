@@ -94,6 +94,7 @@ Options requires these values to be set:
 * **Value** - Default value (if exist).
 * **Type** - Value type, options supports these types:
 
+    * `None` - Any type.
     * `mac` - MAC address.
     * `ip` - Both IPv4 and IPv6 IP addresses.
     * `ipv4` - IPv4 address.
