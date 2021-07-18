@@ -1,0 +1,84 @@
+What is a HatSploit payload? - [[HatSploit Payloads]]
+
+## Writing Payload
+
+So, it's pretty easy to start writing the HatSploit payload. First, you need to know that the base payloads are placed in `hatsploit/payloads`, but if you do not want to make it base, you can write your own payloads database and connect it in HatSploit. (Learn about databases - [[Databases Management]])
+
+## Payload Template
+
+```python
+#!/usr/bin/env python3
+
+#
+# This payload requires HatSploit: https://hatsploit.netlify.app
+# Current source: https://github.com/EntySec/HatSploit
+#
+
+from hatsploit.lib.payload import Payload
+
+
+class HatSploitPayload(Payload):
+    details = {
+        'Category': "",
+        'Name': "",
+        'Payload': "",
+        'Authors': [
+            ''
+        ],
+        'Description': "",
+        'Comments': [
+            ''
+        ],
+        'Architecture': "",
+        'Platform': "",
+        'Risk': "",
+        'Type': ""
+    }
+
+    options = {
+        '': {
+            'Description': "",
+            'Value': "",
+            'Type': None,
+            'Required': True
+        }
+    }
+
+    def run(self):
+        # parse options to option variable
+        option = self.parse_options(self.options)
+
+        payload = "" # make payload and return it
+        return payload
+```
+
+You can remove `options` section if you do not want your payload to require any options.
+
+`hatsploit.base.payload` is a part of HatSploit Python API - [[HatSploit Python API]]
+
+## About Adding Options
+
+If you want your payload to require any options you can add them to `options` variable, you can add unlimited count of options if you want. Options being parsed by `self.parse_options(self.options)`. For example, if you want to add two options:
+
+```python
+options = {
+    'OPT1': {
+        'Description': "Option 1.",
+        'Value': None,
+        'Type': None,
+        'Required': True
+    },
+    'OPT2': {
+        'Description': "Option 2.",
+        'Value': None,
+        'Type': None,
+        'Required': True
+    }
+}
+```
+
+And if you want to parse them both:
+
+```python
+opt1, opt2 = self.parse_options(self.options)
+```
