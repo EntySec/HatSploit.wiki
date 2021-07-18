@@ -1,6 +1,6 @@
 HatSploit Handler is a powerful embedded in main API interface that intended to send payloads to target after successful exploitation.
 
-## Using Handler
+## Handling Sessions
 
 After you wrote your module that should spawn session after successful exploitation with target, there one question - How to do it properly? So, the answer is - using HatSploit Handler.
 
@@ -35,6 +35,35 @@ self.handle_session(
 
     payload=self.payload,
 
+    sender=self.exploit,
+    args=[remote_host, remote_port]
+)
+```
+
+The **sender** function should has `command` argument **at the end** of list of arguments. For example:
+
+```python3
+def exploit(remote_host, remote_port, command):
+    # ...
+```
+
+## Using Blinder
+
+HatSploit Handler has an ability to bypass spawning session and just send raw commands to target through implemented Blinder.
+
+There are HatSploit Handler API for Blinder:
+
+```python3
+def blinder(self, sender, args=[]):
+```
+
+* **sender** - Function that supposed to execute commands on target system.
+* **args** - Arguments for **sender** function.
+
+All you need to do is just set **sender** function and Blinder in your module's `run()` function:
+
+```python3
+self.blinder(
     sender=self.exploit,
     args=[remote_host, remote_port]
 )
