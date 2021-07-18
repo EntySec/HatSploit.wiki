@@ -94,18 +94,18 @@ Options requires these values to be set:
 * **Value** - Default value (if exist).
 * **Type** - Value type, options supports these types:
 
-* `mac` - MAC address.
-* `ip` - Both IPv4 and IPv6 IP addresses.
-* `ipv4` - IPv4 address.
-* `ipv6` - IPv6 address.
-* `ipv4_range` - IPv4 addresses range.
-* `ipv6_range` - IPv6 addresses range.
-* `port` - Port.
-* `port_range` - Ports range.
-* `number` - Both float and integer numbers.
-* `integer` - Integer number.
-* `float` - Float number.
-* `boolean` - Bool value.
-* `session` - Session.
+    * `mac` - MAC address.
+    * `ip` - Both IPv4 and IPv6 IP addresses.
+    * `ipv4` - IPv4 address.
+    * `ipv6` - IPv6 address.
+    * `ipv4_range` - IPv4 addresses range.
+    * `ipv6_range` - IPv6 addresses range.
+    * `port` - Port.
+    * `port_range` - Ports range.
+    * `number` - Both float and integer numbers.
+    * `integer` - Integer number.
+    * `float` - Float number.
+    * `boolean` - Bool value.
+    * `session` - Session.
 
 * **Required** - Option required or not `True` or `False`.
