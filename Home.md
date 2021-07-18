@@ -34,6 +34,7 @@ Before using HatSploit Framework, learn about it here - [About HatSploit](https:
 - [[Databases Management]]
 - [[HatSploit Python API]]
 - [[HatSploit REST API]]
+- [[HatSploit Handler]]
 - [[Writing Modules]]
 - [[Writing Payloads]]
 - [[Writing Plugins]]
