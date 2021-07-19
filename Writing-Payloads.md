@@ -93,7 +93,6 @@ Options requires these values to be set:
 * **Description** - Option description.
 * **Value** - Default value (if exist).
 * **Type** - Value type, options supports these types:
-
     * `None` - Any type.
     * `mac` - MAC address.
     * `ip` - Both IPv4 and IPv6 IP addresses.
@@ -108,5 +107,4 @@ Options requires these values to be set:
     * `float` - Float number.
     * `boolean` - Bool value.
     * `session` - Session.
-
 * **Required** - Option required or not `True` or `False`.
