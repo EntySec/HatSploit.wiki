@@ -55,7 +55,7 @@ class HatSploitPayload(Payload):
 
 ## Payload Rules
 
-You can remove `options` section if you do not want your payload to require any options.
+You can remove the `options` section if you do not want your payload to require any options.
 
 Payload requires these parameters set for [[HatSploit Handler]] to know how to send it to target:
 
