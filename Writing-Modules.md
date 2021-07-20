@@ -69,7 +69,6 @@ class HatSploitModule(Module):
 ## Module Rules
 
 You can remove `options` section if you do not want your module to require any options.
-
 You can remove `commands` section if you do not want your module to bring new commands to HatSploit main interface.
 
 ## About Adding Options
@@ -119,3 +118,42 @@ Options requires these values to be set:
     * `boolean` - Bool value.
     * `session` - Session.
 * **Required** - Option required or not `True` or `False`.
+
+## About Adding Commands
+
+If you want your module to bring any new commands to HatSploit main interface you can add them to `commands` variable, you can add unlimited count of commands if you want. Commands has category and name, so you can not add two similar commands to custom categories. Commands being declared like this:
+
+```
+commands = {
+    'category1': {
+        'command1': {
+            'Description': "Command1 from Category1.",
+            'Usage': "command1 <something>",
+            'MinArgs': 1
+        }
+    },
+    'category2': {
+        'command2': {
+            'Description': "Command2 from Category2.",
+            'Usage': "",
+            'MinArgs': 0
+        }
+    }
+}
+```
+
+And in the module's code, you should create functions:
+
+```
+def command1(self, argc, argv):
+    print("Argument given: " + argv[0])
+
+def command1(self, argc, argv):
+    print("No args required.")
+```
+
+Command requires these values to be set:
+
+* **Description** - Command description.
+* **Usage** - Command usage to display in **MinArgs** not full.
+* **MinArgs** - Minimum count of arguments needed by commands.
