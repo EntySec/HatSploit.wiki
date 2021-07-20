@@ -45,21 +45,22 @@ class HatSploitPayload(Payload):
     }
 
     def run(self):
-        # parse options to option variable
         option = self.parse_options(self.options)
 
-        payload = "" # make payload and return it
+        payload = ""
         return payload
 ```
+
+**NOTE:** `hatsploit.base.payload` is a part of HatSploit Python API - [[HatSploit Python API]]
+
+## Payload Rules
+
+You can remove `options` section if you do not want your payload to require any options.
 
 Payload requires these parameters set for [[HatSploit Handler]] to know how to send it to target:
 
 * **Category** - Can be `stager` or `single` [About Payloads](https://github.com/EntySec/HatSploit/wiki/HatSploit-Payloads#about-payloads).
 * **Type** - Can be `one_side`, `reverse_tcp` or `bind_tcp` [About Payloads](https://github.com/EntySec/HatSploit/wiki/HatSploit-Payloads#about-payloads).
-
-You can remove `options` section if you do not want your payload to require any options.
-
-`hatsploit.base.payload` is a part of HatSploit Python API - [[HatSploit Python API]]
 
 ## About Adding Options
 
