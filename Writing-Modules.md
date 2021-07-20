@@ -123,7 +123,7 @@ Options requires these values to be set:
 
 If you want your module to bring any new commands to HatSploit main interface you can add them to `commands` variable, you can add unlimited count of commands if you want. Commands has category and name, so you can not add two similar commands to custom categories. Commands being declared like this:
 
-```
+```python
 commands = {
     'category1': {
         'command1': {
@@ -144,7 +144,7 @@ commands = {
 
 And in the module's code, you should create functions:
 
-```
+```python
 def command1(self, argc, argv):
     print("Argument given: " + argv[0])
 
