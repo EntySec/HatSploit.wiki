@@ -98,6 +98,14 @@ Payload requires these values to be set:
 * **Platforms** - Supported payload platforms (in array, or if all supported - `None`).
 * **Types** - Supported payload types (in array, or if all supported - `None`).
 
+**NOTE:** Payload option will be available in options section like this:
+
+```
+...
+    PAYLOAD    unix/generic/bash_reverse_tcp    yes         Payload to use.
+...
+```
+
 ## About Adding Options
 
 If you want your module to require any options you can add them to `options` variable, you can add unlimited count of options if you want. Options being parsed by `self.parse_options(self.options)`. For example, if you want to add two options:
