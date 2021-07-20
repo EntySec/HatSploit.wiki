@@ -101,9 +101,9 @@ Payload requires these values to be set:
 **NOTE:** Payload option will be available in options section like this:
 
 ```
-...
-    PAYLOAD    unix/generic/bash_reverse_tcp    yes         Payload to use.
-...
+    Option     Value                              Required    Description                 
+    ------     -----                              --------    -----------  
+    PAYLOAD    unix/generic/netcat_reverse_tcp    yes         Payload to use.
 ```
 
 ## About Adding Options
