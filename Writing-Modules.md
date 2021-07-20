@@ -61,7 +61,7 @@ class HatSploitModule(Module):
     }
 
     def run(self):
-        # do something
+        option = self.parse_options(self.options)
 ```
 
 **NOTE:** `hatsploit.base.module` is a part of HatSploit Python API - [[HatSploit Python API]]
@@ -69,6 +69,7 @@ class HatSploitModule(Module):
 ## Module Rules
 
 You can remove `options` section if you do not want your module to require any options.
+
 You can remove `commands` section if you do not want your module to bring new commands to HatSploit main interface.
 
 ## About Adding Options
