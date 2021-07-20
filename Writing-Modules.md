@@ -7,7 +7,61 @@ So, it's pretty easy to start writing the HatSploit module. First, you need to k
 ## Module Template
 
 ```python
+#!/usr/bin/env python3
 
+#
+# This module requires HatSploit: https://hatsploit.netlify.app
+# Current source: https://github.com/EntySec/HatSploit
+#
+
+from hatsploit.lib.module import Module
+
+
+class HatSploitModule(Module):
+    details = {
+        'Name': "",
+        'Module': "",
+        'Authors': [
+            ''
+        ],
+        'Description': "",
+        'Comments': [
+            ''
+        ],
+        'Platform': "",
+        'Risk': ""
+    }
+
+    payload = {
+        'Description': "",
+        'Value': "",
+        'Categories': None,
+        'Architectures': None,
+        'Platforms': None,
+        'Types': None
+    }
+
+    options = {
+        '': {
+            'Description': "",
+            'Value': None,
+            'Type': None,
+            'Required': True
+        }
+    }
+
+    commands = {
+        '': {
+            '': {
+                'Description': "",
+                'Usage': "",
+                'MinArgs': 1
+            }
+        }
+    }
+
+    def run(self):
+        # do something
 ```
 
 **NOTE:** `hatsploit.base.module` is a part of HatSploit Python API - [[HatSploit Python API]]
@@ -15,6 +69,7 @@ So, it's pretty easy to start writing the HatSploit module. First, you need to k
 ## Module Rules
 
 You can remove `options` section if you do not want your module to require any options.
+You can remove `commands` section if you do not want your module to bring new commands to HatSploit main interface.
 
 ## About Adding Options
 
