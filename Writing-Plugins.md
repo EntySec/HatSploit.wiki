@@ -43,25 +43,47 @@ class HatSploitPlugin(Plugin):
         # do something on loading stage
 ```
 
-You can remove `commands` section if you do not want your plugin to bring new commands to HatSploit main interface.
+**NOTE:** `hatsploit.base.plugin` is a part of HatSploit Python API - [[HatSploit Python API]]
 
-`hatsploit.base.plugin` is a part of HatSploit Python API - [[HatSploit Python API]]
+## Plugin Rules
+
+You can remove `commands` section if you do not want your plugin to bring new commands to HatSploit main interface.
 
 ## About Adding Commands
 
-If you want your plugin to add the new command(s) then you should name your command like the function that will be executed after the command entered.
+If you want your plugin to bring any new commands to HatSploit main interface you can add them to `commands` variable, you can add unlimited count of commands if you want. Commands has category and name, so you can not add two similar commands to custom categories. Commands being declared like this:
 
 ```python
 commands = {
-    'First Commands': {
-        'hello': {
-            'Description': "Print Hello, world!",
-            'Usage': "Usage: hello",
+    'category1': {
+        'command1': {
+            'Description': "Command1 from Category1.",
+            'Usage': "command1 <something>",
             'MinArgs': 1
+        }
+    },
+    'category2': {
+        'command2': {
+            'Description': "Command2 from Category2.",
+            'Usage': "",
+            'MinArgs': 0
         }
     }
 }
-
-def hello(self):
-    self.output_success("Hello, world!")
 ```
+
+And in the plugin's code, you should create functions:
+
+```python
+def command1(self, argc, argv):
+    print("Argument given: " + argv[0])
+
+def command1(self, argc, argv):
+    print("No args required.")
+```
+
+Command requires these values to be set:
+
+* **Description** - Command description.
+* **Usage** - Command usage to display in **MinArgs** not full.
+* **MinArgs** - Minimum count of arguments needed by commands.
