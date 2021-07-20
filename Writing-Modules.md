@@ -68,8 +68,35 @@ class HatSploitModule(Module):
 
 ## Module Rules
 
+You can remove `payload` section if you do not want your module to contain payload (for example for RCE module).
 You can remove `options` section if you do not want your module to require any options.
 You can remove `commands` section if you do not want your module to bring new commands to HatSploit main interface.
+
+## About Adding Payload
+
+If you want your module to has payload (or give user an ability to set its own payload), then you should add `payload` section:
+
+```python
+payload = {
+    'Description': "Payload to use.",
+    'Value': "unix/generic/netcat_reverse_tcp",
+    'Categories': None,
+    'Architectures': None,
+    'Platforms': None,
+    'Types': None
+}
+```
+
+**NOTE:** Module user will be able to set payload by setting `PAYLOAD` option, so section **Value** is not required if module does not has default payload. Read about payloads here - [[HatSploit Payloads]].
+
+Payload requires these values to be set:
+
+* **Description** - `PAYLOAD` option description.
+* **Value** - Default payload used by module (**optional**).
+* **Categories** - Supported payload categories (in array, or if all supported - `None`).
+* **Architectures** - Supported payload architectures (in array, or if all supported - `None`).
+* **Platforms** - Supported payload platforms (in array, or if all supported - `None`).
+* **Types** - Supported payload types (in array, or if all supported - `None`).
 
 ## About Adding Options
 
