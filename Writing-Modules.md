@@ -1,0 +1,65 @@
+What is a HatSploit module? - [[HatSploit Modules]]
+
+## Writing Module
+
+So, it's pretty easy to start writing the HatSploit module. First, you need to know that the base modules are placed in `hatsploit/modules`, but if you do not want to make it base, you can write your own modules database and connect it in HatSploit. (Learn about databases - [[Databases Management]])
+
+## Module Template
+
+```python
+
+```
+
+**NOTE:** `hatsploit.base.module` is a part of HatSploit Python API - [[HatSploit Python API]]
+
+## Module Rules
+
+You can remove `options` section if you do not want your module to require any options.
+
+## About Adding Options
+
+If you want your module to require any options you can add them to `options` variable, you can add unlimited count of options if you want. Options being parsed by `self.parse_options(self.options)`. For example, if you want to add two options:
+
+```python
+options = {
+    'OPT1': {
+        'Description': "Option 1.",
+        'Value': None,
+        'Type': None,
+        'Required': True
+    },
+    'OPT2': {
+        'Description': "Option 2.",
+        'Value': None,
+        'Type': None,
+        'Required': True
+    }
+}
+```
+
+And if you want to parse them both:
+
+```python
+opt1, opt2 = self.parse_options(self.options)
+```
+
+Options requires these values to be set:
+
+* **Description** - Option description.
+* **Value** - Default value (if exist).
+* **Type** - Value type, options supports these types:
+    * `None` - Any type.
+    * `mac` - MAC address.
+    * `ip` - Both IPv4 and IPv6 IP addresses.
+    * `ipv4` - IPv4 address.
+    * `ipv6` - IPv6 address.
+    * `ipv4_range` - IPv4 addresses range.
+    * `ipv6_range` - IPv6 addresses range.
+    * `port` - Port.
+    * `port_range` - Ports range.
+    * `number` - Both float and integer numbers.
+    * `integer` - Integer number.
+    * `float` - Float number.
+    * `boolean` - Bool value.
+    * `session` - Session.
+* **Required** - Option required or not `True` or `False`.
