@@ -47,11 +47,11 @@ class HatSploitPlugin(Plugin):
 
 ## Plugin Rules
 
-You can remove `commands` section if you do not want your plugin to bring new commands to HatSploit main interface.
+You can remove the `commands` section if you do not want your plugin to bring new commands to HatSploit main interface.
 
 ## About Adding Commands
 
-If you want your plugin to bring any new commands to HatSploit main interface you can add them to `commands` variable, you can add unlimited count of commands if you want. Commands has category and name, so you can not add two similar commands to custom categories. Commands being declared like this:
+If you want your plugin to bring any new commands to HatSploit main interface you can add them to the `commands` variable, you can add an unlimited count of commands if you want. Commands have category and name, so you can not add two similar commands to custom categories. Commands being declared like this:
 
 ```python
 commands = {
