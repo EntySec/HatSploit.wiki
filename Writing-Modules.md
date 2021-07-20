@@ -68,9 +68,9 @@ class HatSploitModule(Module):
 
 ## Module Rules
 
-You can remove `payload` section if you do not want your module to contain payload (for example for RCE module).
-You can remove `options` section if you do not want your module to require any options.
-You can remove `commands` section if you do not want your module to bring new commands to HatSploit main interface.
+You can remove the `payload` section if you do not want your module to contain the payload (for example for the RCE module).
+You can remove the `options` section if you do not want your module to require any options.
+You can remove the `commands` section if you do not want your module to bring new commands to HatSploit main interface.
 
 ## About Adding Payload
 
@@ -87,7 +87,7 @@ payload = {
 }
 ```
 
-**NOTE:** Module user will be able to set payload by setting `PAYLOAD` option, so section **Value** is not required if module does not has default payload. Read about payloads here - [[HatSploit Payloads]].
+**NOTE:** Module user will be able to set payload by setting `PAYLOAD` option, so section **Value** is not required if the module does not have default payload. Read about payloads here - [[HatSploit Payloads]].
 
 Payload requires these values to be set:
 
@@ -156,7 +156,7 @@ Options requires these values to be set:
 
 ## About Adding Commands
 
-If you want your module to bring any new commands to HatSploit main interface you can add them to `commands` variable, you can add unlimited count of commands if you want. Commands has category and name, so you can not add two similar commands to custom categories. Commands being declared like this:
+If you want your module to bring any new commands to HatSploit main interface you can add them to the `commands` variable, you can add an unlimited count of commands if you want. Commands have category and name, so you can not add two similar commands to custom categories. Commands being declared like this:
 
 ```python
 commands = {
