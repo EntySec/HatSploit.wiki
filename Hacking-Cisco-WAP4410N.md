@@ -1,8 +1,8 @@
-HatSploit is a powerful framework, so it has few modules for exploiting popular models of routers, and Cisco is not an exclusion. So, I just wrote this article to help understand that HatSploit can be used also for entering IoT devices like Cisco WAP4410N. So, some years ago security researchers found critical remote code execution vulnerability that can be reached by sending trigger request to backdoor, placed in these models of routers.
+HatSploit is a powerful framework, so it has modules for exploiting popular models of routers, and Cisco is not an exclusion. So, I just wrote this article to help understand that HatSploit can be used also for entering IoT devices like Cisco WAP4410N. A few years ago some security researchers found a critical remote code execution vulnerability that can be reached by sending trigger a request to the backdoor, placed in these models of routers.
 
-Backdoor found in Cisco devices like Cisco WAP4410N and Linksys WAG200G. Also some few brands - Netgear DGN2000, OpenWAG200 and LevelOne WBR3460B. Backdoor is a simple listener on port `32764` that allows to disclosure credentials and execute commands on OS level. It is currently not known why the routers are listening on that port. Many have suggested that this is yet another way for someone to spy on people around the world, and while that is a possibility, it is not the only one.
+Backdoor found in Cisco devices like Cisco WAP4410N and Linksys WAG200G. Also, some brands - Netgear DGN2000, OpenWAG200, and LevelOne WBR3460B are vulnerable. This backdoor is a simple listener on port `32764` that allows disclosure credentials and execute commands on OS level. It is currently not known why the routers are listening on that port. Many have suggested that this is yet another way for someone to spy on people around the world, and while that is a possibility, it is not the only one.
 
-HatSploit has few exploits that triggers backdoor and extracts credentials or execute commands leading to payload execution.
+HatSploit has few exploits that trigger backdoor and extracts credentials or execute commands leading to payload execution.
 
 * `exploit/linux/multi/32764_code_execution` - Code execution/ Payload execution.
 * `exploit/linux/multi/32764_credentials_disclosure` - Credentials disclosure.
