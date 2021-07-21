@@ -46,7 +46,7 @@ HatSploit's module `exploit/linux/multi/32764_code_execution` has command for th
 ```
 (hsf: exploit: TCP 32764 Backdoor Remote Code Execution)> get_endian 192.168.2.1
 [*] Detecting endian
-[I] Endian detected: big
+[i] Endian detected: big
 (hsf: exploit: TCP 32764 Backdoor Remote Code Execution)>
 ```
 
