@@ -1,6 +1,6 @@
 HatSploit is a powerful framework, so it has modules for exploiting popular models of routers, and Cisco is not an exclusion. So, I just wrote this article to help understand that HatSploit can be used also for entering IoT devices like Cisco WAP4410N.
 
-A few years ago some security researchers found a critical remote code execution vulnerability that can be reached by sending trigger a request to the backdoor, placed in these models of routers.
+A few years ago some security researchers found a critical remote code execution vulnerability that can be reached by sending trigger a request to the backdoor, placed in some popular models of routers.
 
 Backdoor found in Cisco devices like Cisco WAP4410N and Linksys WAG200G. Also, some brands - Netgear DGN2000, OpenWAG200, and LevelOne WBR3460B are vulnerable. This backdoor is a simple listener on port `32764` that allows disclosure credentials and execute commands on OS level.
 
