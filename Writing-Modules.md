@@ -52,11 +52,9 @@ class HatSploitModule(Module):
 
     commands = {
         '': {
-            '': {
-                'Description': "",
-                'Usage': "",
-                'MinArgs': 1
-            }
+            'Description': "",
+            'Usage': "",
+            'MinArgs': 1
         }
     }
 
@@ -156,23 +154,19 @@ Options requires these values to be set:
 
 ## About Adding Commands
 
-If you want your module to bring any new commands to HatSploit main interface you can add them to the `commands` variable, you can add an unlimited count of commands if you want. Commands have category and name, so you can not add two similar commands to custom categories. Commands being declared like this:
+If you want your module to bring any new commands to HatSploit module interface you can add them to the `commands` variable, you can add an unlimited count of commands if you want. Commands have category and name, so you can not add two similar commands to custom categories. Commands being declared like this:
 
 ```python
 commands = {
-    'category1': {
-        'command1': {
-            'Description': "Command1 from Category1.",
-            'Usage': "command1 <something>",
-            'MinArgs': 1
-        }
+    'command1': {
+        'Description': "Command1 from Category1.",
+        'Usage': "command1 <something>",
+        'MinArgs': 1
     },
-    'category2': {
-        'command2': {
-            'Description': "Command2 from Category2.",
-            'Usage': "",
-            'MinArgs': 0
-        }
+    'command2': {
+        'Description': "Command2 from Category2.",
+        'Usage': "",
+        'MinArgs': 0
     }
 }
 ```
@@ -192,3 +186,5 @@ Command requires these values to be set:
 * **Description** - Command description.
 * **Usage** - Command usage to display in **MinArgs** not full.
 * **MinArgs** - Minimum count of arguments needed by commands.
+
+**NOTE:** Commands added from module will be available only if module used.
