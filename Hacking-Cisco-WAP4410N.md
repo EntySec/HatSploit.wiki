@@ -11,6 +11,38 @@ HatSploit has few exploits that trigger backdoor and extracts credentials or exe
 * `exploit/linux/multi/32764_code_execution` - Code execution/ Payload execution.
 * `exploit/linux/multi/32764_credentials_disclosure` - Credentials disclosure.
 
+## Vulnerable devices
+
+- Linksys WAG120N
+- Netgear DG834B V5.01.14
+- Netgear DGN2000 1.1.1, 1.1.11.0, 1.3.10.0, 1.3.11.0, 1.3.12.0
+- Netgear WPNT834
+- OpenWAG200
+- Cisco RVS4000 fwv 2.0.3.2 & 1.3.0.5
+- Cisco WAP4410N
+- Cisco WRVS4400N
+- Cisco WRVS4400N
+- Diamond DSL642WLG / SerComm IP806Gx v2 TI
+- LevelOne WBR3460B
+- Linksys RVS4000 Firmware V1.3.3.5
+- Linksys WAG120N
+- Linksys WAG160n v1 and v2
+- Linksys WAG200G
+- Linksys WAG320N
+- Linksys WAG54G2
+- Linksys WAG54GS
+- Linksys WRT350N v2 fw 2.00.19
+- Linksys WRT300N fw 2.00.17
+- Netgear DG834[0, GB, N, PN, GT] version < 5
+- Netgear DGN1000
+- Netgear DGN1000[B] N150
+- Netgear DGN2000B
+- Netgear DGN3500
+- Netgear DGND3300
+- Netgear DGND3300Bv2 fwv 2.1.00.53_1.00.53GR
+- Netgear DM111Pv2
+- Netgear JNR3210
+
 ## Practising
 
 First, we need to select this module in HatSploit and configure options.
