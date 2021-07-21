@@ -1,47 +1,13 @@
-HatSploit is a powerful framework, so it has modules for exploiting popular models of routers, and Cisco is not an exclusion. So, I just wrote this article to help understand that HatSploit can be used also for entering IoT devices like Cisco WAP4410N.
+HatSploit is a powerful framework, so it has a lot of modules for exploiting popular models of routers, and Cisco is not an exclusion. So, I just wrote this article to help understand that HatSploit can be used also for entering IoT devices like Cisco WAP4410N.
 
 A few years ago some security researchers found a critical remote code execution vulnerability that can be reached by sending trigger a request to the backdoor, placed in some popular models of routers.
 
 Backdoor found in Cisco devices like Cisco WAP4410N and Linksys WAG200G. Also, some brands - Netgear DGN2000, OpenWAG200, and LevelOne WBR3460B are vulnerable. This backdoor is a simple listener on port `32764` that allows disclosure credentials and execute commands on OS level.
 
-It is currently not known why the routers are listening on that port. Many have suggested that this is yet another way for someone to spy on people around the world, and while that is a possibility, it is not the only one.
-
 HatSploit has few exploits that trigger backdoor and extracts credentials or execute commands leading to payload execution.
 
 * `exploit/linux/multi/32764_code_execution` - Code execution/ Payload execution.
 * `exploit/linux/multi/32764_credentials_disclosure` - Credentials disclosure.
-
-## Vulnerable devices
-
-- Linksys WAG120N
-- Netgear DG834B V5.01.14
-- Netgear DGN2000 1.1.1, 1.1.11.0, 1.3.10.0, 1.3.11.0, 1.3.12.0
-- Netgear WPNT834
-- OpenWAG200
-- Cisco RVS4000 fwv 2.0.3.2 & 1.3.0.5
-- Cisco WAP4410N
-- Cisco WRVS4400N
-- Cisco WRVS4400N
-- Diamond DSL642WLG / SerComm IP806Gx v2 TI
-- LevelOne WBR3460B
-- Linksys RVS4000 Firmware V1.3.3.5
-- Linksys WAG120N
-- Linksys WAG160n v1 and v2
-- Linksys WAG200G
-- Linksys WAG320N
-- Linksys WAG54G2
-- Linksys WAG54GS
-- Linksys WRT350N v2 fw 2.00.19
-- Linksys WRT300N fw 2.00.17
-- Netgear DG834[0, GB, N, PN, GT] version < 5
-- Netgear DGN1000
-- Netgear DGN1000[B] N150
-- Netgear DGN2000B
-- Netgear DGN3500
-- Netgear DGND3300
-- Netgear DGND3300Bv2 fwv 2.1.00.53_1.00.53GR
-- Netgear DM111Pv2
-- Netgear JNR3210
 
 ## Practising
 
@@ -124,3 +90,35 @@ dev
 bin
 [VAP0 @ wap797356]#
 ```
+
+## Vulnerable devices
+
+- Linksys WAG120N
+- Netgear DG834B V5.01.14
+- Netgear DGN2000 1.1.1, 1.1.11.0, 1.3.10.0, 1.3.11.0, 1.3.12.0
+- Netgear WPNT834
+- OpenWAG200
+- Cisco RVS4000 fwv 2.0.3.2 & 1.3.0.5
+- Cisco WAP4410N
+- Cisco WRVS4400N
+- Cisco WRVS4400N
+- Diamond DSL642WLG / SerComm IP806Gx v2 TI
+- LevelOne WBR3460B
+- Linksys RVS4000 Firmware V1.3.3.5
+- Linksys WAG120N
+- Linksys WAG160n v1 and v2
+- Linksys WAG200G
+- Linksys WAG320N
+- Linksys WAG54G2
+- Linksys WAG54GS
+- Linksys WRT350N v2 fw 2.00.19
+- Linksys WRT300N fw 2.00.17
+- Netgear DG834[0, GB, N, PN, GT] version < 5
+- Netgear DGN1000
+- Netgear DGN1000[B] N150
+- Netgear DGN2000B
+- Netgear DGN3500
+- Netgear DGND3300
+- Netgear DGND3300Bv2 fwv 2.1.00.53_1.00.53GR
+- Netgear DM111Pv2
+- Netgear JNR3210
