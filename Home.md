@@ -25,6 +25,7 @@ Before using HatSploit Framework, learn about it here - [About HatSploit](https:
 
 ## HatSploit in the Wild
 
+- [[Hacking Cisco WAP4410N]]
 - [[Hacking D-Link DIR-645]]
 - [[Hacking Windows via Small Command]]
 - [[Trolling macOS Users]]
