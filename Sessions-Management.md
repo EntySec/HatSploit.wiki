@@ -14,12 +14,12 @@ Sessions have an id, platform, type, host and port. Type can be for example `she
 
 ## Opening Session
 
-You cannot open a session manually, you can just use a module that handles a session after execution, for example, `unix/stager/reverse_tcp`.
+You cannot open a session manually, you can just use a module that handles a session after execution, for example, `exploit/unix/handler/reverse_tcp`.
 
 ```
-(hsf)> use exploit/unix/stager/reverse_tcp
+(hsf)> use exploit/unix/handler/reverse_tcp
 [*] Using default payload unix/generic/bash_reverse_tcp...
-(hsf: exploit: Reverse TCP Stager)> run
+(hsf: exploit: Reverse TCP Handler)> run
 [*] Listening on port 8888...
 [*] Establishing connection...
 [*] Sending payload stage...
@@ -27,7 +27,7 @@ You cannot open a session manually, you can just use a module that handles a ses
 [*] Listening on port 8888...
 [*] Establishing connection...
 [+] Session 0 opened!
-(hsf: exploit: Reverse TCP Stager)> sessions -l
+(hsf: exploit: Reverse TCP Handler)> sessions -l
  
 Opened Sessions:
  
@@ -35,7 +35,7 @@ Opened Sessions:
     --    --------    ----     ----            ----    --------      ---------    
     0     unix        shell    192.168.1.95    8888    [redacted]    [redacted] 
  
-(hsf: exploit: Reverse TCP Stager)> 
+(hsf: exploit: Reverse TCP Handler)> 
 ```
 
 ## Listing Sessions
@@ -43,7 +43,7 @@ Opened Sessions:
 For getting a list of all opened sessions, you can use `sessions -l`.
 
 ```
-(hsf: exploit: Reverse TCP Stager)> sessions -l
+(hsf: exploit: Reverse TCP Handler)> sessions -l
  
 Opened Sessions:
  
@@ -53,7 +53,7 @@ Opened Sessions:
     1     unix        shell    192.168.1.95    8888    [redacted]    [redacted] 
     2     unix        shell    192.168.1.95    8888    [redacted]    [redacted] 
  
-(hsf: exploit: Reverse TCP Stager)> 
+(hsf: exploit: Reverse TCP Handler)> 
 ```
 
 ## Closing Session
@@ -65,7 +65,7 @@ You can close an opened session just knowing its platform and id. Use `sessions 
 To interact with session, you can use `sessions -i <session_id>`.
 
 ```
-(hsf: exploit: Reverse TCP Stager)> sessions -i 0
+(hsf: exploit: Reverse TCP Handler)> sessions -i 0
 [*] Interacting with session 0...
 [+] Interactive connection spawned!
 [i] Type commands below.
