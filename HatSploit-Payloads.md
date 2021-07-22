@@ -39,7 +39,7 @@ Payload Options (unix/generic/bash_reverse_tcp):
     CBHOST    192.168.1.95    yes         Connect-back host.    
     CBPORT    8888            yes         Connect-back port.    
  
-(hsf: exploit: Reverse TCP Stager)>
+(hsf: exploit: Reverse TCP Handler)>
 ```
 
 As we can see, the module has a pre-configured payload in it - `unix/generic/bash_reverse_tcp`. `unix/generic/bash_reverse_tcp` - a payload that intended to be sent to the target after getting a reverse shell connection.
