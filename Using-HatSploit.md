@@ -52,6 +52,31 @@ Core Commands:
     show       Show specified information.
 ```
 
+## Using Run Options
+
+Run options are options that you can select on startup via command-line arguments.
+
+```
+usage: hsf [-h] [-c] [--check-modules] [--check-payloads] [--check-plugins]
+           [-u] [--rest-api] [--port PORT] [-s SCRIPT] [--no-exit]
+
+Modular penetration testing platform that enables you to write, test, and
+execute exploit code.
+
+optional arguments:
+  -h, --help            show this help message and exit
+  -c, --check           Check base modules, payloads and plugins.
+  --check-modules       Check only base modules.
+  --check-payloads      Check only base payloads.
+  --check-plugins       Check only base plugins.
+  -u, --update          Update HatSploit Framework.
+  --rest-api            Run HatSploit with REST API.
+  --port PORT           HatSploit REST API port. [default: 8008]
+  -s SCRIPT, --script SCRIPT
+                        Execute HatSploit commands from script file.
+  --no-exit             Do not exit after script execution.
+```
+
 ## HatSploit Structure
 
 **HatSploit Modules**
