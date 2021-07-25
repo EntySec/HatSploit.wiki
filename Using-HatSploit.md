@@ -78,6 +78,7 @@ Run options are options that you can select on startup via command-line argument
 ```
 usage: hsf [-h] [-c] [--check-modules] [--check-payloads] [--check-plugins]
            [-u] [--rest-api] [--port PORT] [-s SCRIPT] [--no-exit]
+           [--no-startup]
 
 Modular penetration testing platform that enables you to write, test, and
 execute exploit code.
@@ -94,6 +95,7 @@ optional arguments:
   -s SCRIPT, --script SCRIPT
                         Execute HatSploit commands from script file.
   --no-exit             Do not exit after script execution.
+  --no-startup          Do not execute startup.hsf file.
 ```
 
 ## HatSploit Structure
