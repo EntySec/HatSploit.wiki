@@ -25,7 +25,7 @@ After all these setup steps completed, the main HatSploit interface appears.
     II       'T; ;P'     .-`'---``_.'
   IIIIII      'YvP'      (__...--``
  
-    --=( HatSploit Framework Paranoid v2.0.0
+    --=( HatSploit Framework 2.0.0 Original
 --==--=( Developed by EntySec (https://entysec.netlify.app/)
     --=( 49 modules | 30 payloads | 1 plugins
 
