@@ -52,6 +52,25 @@ Core Commands:
     show       Show specified information.
 ```
 
+HatSploit Framework interface has special functions:
+
+* `!` is used to execute system command.
+
+```
+(hsf)> !whoami
+[*] Executing system command: whoami
+
+enty8080
+(hsf)>
+```
+
+* `#` is used for commenting.
+
+```
+(hsf)> # just a comment
+(hsf)>
+```
+
 ## Using Run Options
 
 Run options are options that you can select on startup via command-line arguments.
