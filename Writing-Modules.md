@@ -62,7 +62,7 @@ class HatSploitModule(Module):
         option = self.parse_options(self.options)
 ```
 
-**NOTE:** `hatsploit.base.module` is a part of HatSploit Python API - [[HatSploit Python API]]
+**NOTE:** `hatsploit.lib.module` is a part of HatSploit Python API - [[HatSploit Python API]]
 
 ## Module Rules
 
