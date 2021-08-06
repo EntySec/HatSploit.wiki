@@ -51,7 +51,7 @@ class HatSploitPayload(Payload):
         return payload
 ```
 
-**NOTE:** `hatsploit.base.payload` is a part of HatSploit Python API - [[HatSploit Python API]]
+**NOTE:** `hatsploit.lib.payload` is a part of HatSploit Python API - [[HatSploit Python API]]
 
 ## Payload Rules
 
