@@ -14,7 +14,7 @@ So, it's pretty easy to start writing the HatSploit plugin. First, you need to k
 # Current source: https://github.com/EntySec/HatSploit
 #
 
-from hatsploit.base.plugin import Plugin
+from hatsploit.lib.plugin import Plugin
 
 
 class HatSploitPlugin(Plugin):
@@ -43,7 +43,7 @@ class HatSploitPlugin(Plugin):
         # do something on loading stage
 ```
 
-**NOTE:** `hatsploit.base.plugin` is a part of HatSploit Python API - [[HatSploit Python API]]
+**NOTE:** `hatsploit.lib.plugin` is a part of HatSploit Python API - [[HatSploit Python API]]
 
 ## Plugin Rules
 
