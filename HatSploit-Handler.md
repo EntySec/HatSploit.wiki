@@ -9,7 +9,7 @@ There are HatSploit Handler API for handling sessions:
 ```python3
 handle_session(self, host, port, payload, sender=None, args=[],
                      delim=';', remote_host=None, location='/tmp', timeout=None,
-                     method=None, post="printf", linemax=100):
+                     method=None, manual=False, post="printf", linemax=100):
 ```
 
 * **host** - Local host to listen for session on.
@@ -22,6 +22,7 @@ handle_session(self, host, port, payload, sender=None, args=[],
 * **location** - Location to drop `stager` payloads.
 * **timeout** - Timeout for waiting target to connect.
 * **method** - Method can be `reverse_tcp` or `bind_tcp`.
+* **manual** - Works if no sender and method available (for manual session handling).
 * **post** - Post method to send `stager` payload (Can be `printf`, `echo`, `wget`).
 * **linemax** - Command that being executed maximum size.
 
