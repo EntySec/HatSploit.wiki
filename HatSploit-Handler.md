@@ -23,7 +23,7 @@ handle_session(self, host, port, payload, sender=None, args=[],
 * **timeout** - Timeout for waiting target to connect.
 * **method** - Method can be `reverse_tcp` or `bind_tcp`.
 * **manual** - Works if no sender and method available (for manual session handling).
-* **post** - Post method to send `stager` payload (Can be `printf`, `echo`, `wget`).
+* **post** - Post method to send `stager` payload (Can be `printf`, `echo`, `wget` or `raw`). (`raw` - method that sends raw payload if available)
 * **linemax** - Command that being executed maximum size.
 
 All you need in your module is to write **sender** function, that will execute commands on target through, for example RCE vulnerability and set handler to work from `run()` function:
