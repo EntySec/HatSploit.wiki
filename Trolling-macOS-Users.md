@@ -14,17 +14,16 @@ HatSploit Framework has a payload named `macos/x64/say`, you can see it below.
 
 import struct
 
-from hatvenom import HatVenom
 from hatsploit.lib.payload import Payload
 
 
-class HatSploitPayload(Payload, HatVenom):
+class HatSploitPayload(Payload):
     details = {
         'Category': "stager",
         'Name': "macOS x64 Say",
         'Payload': "macos/x64/say",
         'Authors': [
-            'Ivan Nikolsky (enty8080)'
+            'Ivan Nikolsky (enty8080) - payload developer'
         ],
         'Description': "Say payload for macOS x64.",
         'Comments': [
@@ -48,13 +47,7 @@ class HatSploitPayload(Payload, HatVenom):
     def run(self):
         message = self.parse_options(self.options)
 
-        offsets = {
-            'message': (message + '\x00').encode(),
-            'call': b'\xe8' + struct.pack("<I", len((message + '\x00').encode()) + 0xd)
-        }
-
-        self.output_process("Generating shellcode...")
-        shellcode = (
+        return (
             b"\x48\x31\xC0"          # xor rax,rax
             b"\xB8\x3B\x00\x00\x02"  # mov eax,0x200003b
             b":call:"
@@ -68,12 +61,10 @@ class HatSploitPayload(Payload, HatVenom):
             b"\x57"                  # push rdi
             b"\x48\x89\xE6"          # mov rsi,rsp
             b"\x0F\x05"              # loadall286
-        )
-
-        self.output_process("Generating payload...")
-        payload = self.generate('macho', 'x64', shellcode, offsets)
-
-        return payload
+        ), {
+            'message': (message + '\x00').encode(),
+            'call': b'\xe8' + struct.pack("<I", len((message + '\x00').encode()) + 0xd)
+        }
 ```
 
 This payload provides a macOS x64 Mach-O executable that just says something (funny I think). You can see its assembly code below.
