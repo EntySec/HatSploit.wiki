@@ -25,7 +25,7 @@ Before using HatSploit Framework, learn about it here - [About HatSploit](https:
 
 ## HatSploit in the Wild
 
-- [[Hacking Windows with MS17-010]]
+- [[Exploiting Windows EternalBlue]]
 - [[HatSploit as C2C server]]
 - [[Hacking Cisco WAP4410N]]
 - [[Hacking D-Link DIR-645]]
