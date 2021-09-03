@@ -2,7 +2,7 @@ What is a HatSploit module? - [[HatSploit Modules]]
 
 ## Writing Module
 
-So, it's pretty easy to start writing the HatSploit module. First, you need to know that the base modules are placed in `hatsploit/modules`, but if you do not want to make it base, you can write your own modules database and connect it in HatSploit. (Learn about databases - [[Databases Management]])
+So, it's pretty easy to start writing the HatSploit module. First, you need to know that the base modules are placed in `hatsploit/modules`, but if you do not want to make it base, you can write your own module database and connect it in HatSploit. (Learn about databases - [[Databases Management]])
 
 ## Module Template
 

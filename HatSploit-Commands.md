@@ -55,39 +55,39 @@ Usage: search [option] [<keyword>]
 
 ### `modules_db`
 
-Manage modules databases.
+Manage module databases.
 
 ```
 Usage: modules_db <option> [arguments]
 
-  -l, --list                        List all connected modules databases.
-  -d, --disconnect <name>           Disconnect specified modules database.
-  -c, --connect <name> <path>       Connect new modules database.
-  -b, --build <path> <output_path>  Build modules database from modules path.
+  -l, --list                        List all connected module databases.
+  -d, --disconnect <name>           Disconnect specified module database.
+  -c, --connect <name> <path>       Connect new module database.
+  -b, --build <path> <output_path>  Build module database from modules path.
 ```
 
 ### `payloads_db`
 
-Manage payloads databases.
+Manage payload databases.
 
 ```
 Usage: payloads_db <option> [arguments]
 
-  -l, --list                        List all connected payloads databases.
-  -d, --disconnect <name>           Disconnect specified payloads database.
-  -c, --connect <name> <path>       Connect new payloads database.
-  -b, --build <path> <output_path>  Build payloads database from payloads path.
+  -l, --list                        List all connected payload databases.
+  -d, --disconnect <name>           Disconnect specified payload database.
+  -c, --connect <name> <path>       Connect new payload database.
+  -b, --build <path> <output_path>  Build payload database from payloads path.
 ```
 
 ### `plugins_db`
 
-Manage plugins databases.
+Manage plugin databases.
 
 ```
 Usage: plugins_db <option> [arguments]
 
-  -l, --list                        List all connected plugins databases.
-  -d, --disconnect <name>           Disconnect specified plugins database.
-  -c, --connect <name> <path>       Connect new plugins database.
-  -b, --build <path> <output_path>  Build plugins database from plugins path.
+  -l, --list                        List all connected plugin databases.
+  -d, --disconnect <name>           Disconnect specified plugin database.
+  -c, --connect <name> <path>       Connect new plugin database.
+  -b, --build <path> <output_path>  Build plugin database from plugins path.
 ```

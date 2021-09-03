@@ -2,7 +2,7 @@ What is a HatSploit plugin? - [[HatSploit Plugins]]
 
 ## Writing Plugin
 
-So, it's pretty easy to start writing the HatSploit plugin. First, you need to know that the base plugins are placed in `hatsploit/plugins`, but if you do not want to make it base, you can write your own plugins database and connect it in HatSploit. (Learn about databases - [[Databases Management]])
+So, it's pretty easy to start writing the HatSploit plugin. First, you need to know that the base plugins are placed in `hatsploit/plugins`, but if you do not want to make it base, you can write your own plugin database and connect it in HatSploit. (Learn about databases - [[Databases Management]])
 
 ## Plugin Template
 

@@ -2,7 +2,7 @@ What is a HatSploit payload? - [[HatSploit Payloads]]
 
 ## Writing Payload
 
-So, it's pretty easy to start writing the HatSploit payload. First, you need to know that the base payloads are placed in `hatsploit/payloads`, but if you do not want to make it base, you can write your own payloads database and connect it in HatSploit. (Learn about databases - [[Databases Management]])
+So, it's pretty easy to start writing the HatSploit payload. First, you need to know that the base payloads are placed in `hatsploit/payloads`, but if you do not want to make it base, you can write your own payload database and connect it in HatSploit. (Learn about databases - [[Databases Management]])
 
 ## Payload Template
 
