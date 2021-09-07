@@ -49,6 +49,8 @@ So, let's use it and scan ports on some target.
 
 HatSploit module has options, and they can be set using the `set` command. For getting a list of module options, you can use the `show options` command.
 
+**NOTE:** You can use the `set` command with the `file:<file>` value to set the file of values.
+
 ```
 (hsf: auxiliary: Port Scanner)> show options
  
@@ -59,7 +61,7 @@ Module Options (auxiliary/multi/scanner/port_scanner):
     RANGE     0-65535    yes         Ports to scan.    
     RHOST                yes         Remote host.      
  
-(hsf: auxiliary: Port Scanner)> 
+(hsf: auxiliary: Port Scanner)> set rhost 127.0.0.1
 ```
 
 Set required options and start scanning. For running module HatSploit has the command `run`, also you can run the module in the background with `run -j`.
