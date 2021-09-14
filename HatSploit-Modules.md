@@ -49,8 +49,6 @@ So, let's use it and scan ports on some target.
 
 HatSploit module has options, and they can be set using the `set` command. For getting a list of module options, you can use the `show options` command.
 
-**NOTE:** You can use the `set` command with the `file:<file>` value to set the file of values.
-
 ```
 (hsf: auxiliary: Port Scanner)> show options
  
