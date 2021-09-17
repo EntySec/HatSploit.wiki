@@ -138,7 +138,7 @@ Options requires these values to be set:
 * **Type** - Value type, options supports these types:
     * `None` - Any type.
     * `mac` - MAC address.
-    * `ip` - Both IPv4 and IPv6 IP addresses.
+    * `ip` - Both IPv4 and IPv6 IP addresses. (Use `ip->file` to allow file with IP addresses)
     * `ipv4` - IPv4 address.
     * `ipv6` - IPv6 address.
     * `ipv4_range` - IPv4 addresses range.
