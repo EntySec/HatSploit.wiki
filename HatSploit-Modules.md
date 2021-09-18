@@ -62,6 +62,8 @@ Module Options (auxiliary/multi/scanner/port_scanner):
 (hsf: auxiliary: Port Scanner)> set rhost 127.0.0.1
 ```
 
+**NOTE:** If you want to set a file with values, use `file:<path>`. For example `set rhost file:/tmp/hosts`.
+
 Set required options and start scanning. For running module HatSploit has the command `run`, also you can run the module in the background with `run -j`.
 
 ```
