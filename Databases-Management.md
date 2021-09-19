@@ -12,10 +12,10 @@ HatSploit will ask you to build base databases automatically at startup.
 
 ## Managing Module Databases
 
-For managing module databases, HatSploit has a `modules_db` command.
+For managing module databases, HatSploit has a `module_db` command.
 
 ```
-Usage: modules_db <option> [arguments]
+Usage: module_db <option> [arguments]
 
   -l, --list                        List all connected module databases.
   -d, --disconnect <name>           Disconnect specified module database.
@@ -25,10 +25,10 @@ Usage: modules_db <option> [arguments]
 
 ### Listing Module Databases
 
-For getting a list of module databases, use `modules_db -l`.
+For getting a list of module databases, use `module_db -l`.
 
 ```
-(hsf)> modules_db -l
+(hsf)> module_db -l
 
 Connected Module Databases:
  
@@ -41,20 +41,20 @@ Connected Module Databases:
 
 ### Disconnecting Module Database
 
-To disconnect specified module database, use `modules_db -d <name>`
+To disconnect specified module database, use `module_db -d <name>`
 
 ### Connecting Module Database
 
-To connect specified module database, use `modules_db -c <name> <path>`
+To connect specified module database, use `module_db -c <name> <path>`
 
 ### Building Module Database
 
-To build a module database, you should use `modules_db -b <path> <output_path>`, where `<path>` is the path to the directory containing your modules (like `hatsploit/modules`) and `<output_path>` is the path output generated module to.
+To build a module database, you should use `module_db -b <path> <output_path>`, where `<path>` is the path to the directory containing your modules (like `hatsploit/modules`) and `<output_path>` is the path output generated module to.
 
 ```
-(hsf)> modules_db -b /Users/enty8080/modules /Users/enty8080/modules.json
-(hsf)> modules_db -c my_modules /Users/enty8080/modules.json
-(hsf)> modules_db -l
+(hsf)> module_db -b /Users/enty8080/modules /Users/enty8080/modules.json
+(hsf)> module_db -c my_modules /Users/enty8080/modules.json
+(hsf)> module_db -l
 
 Connected Module Databases:
 
@@ -68,10 +68,10 @@ Connected Module Databases:
 
 ## Managing Payload Databases
 
-For managing payload databases, HatSploit has a `payloads_db` command.
+For managing payload databases, HatSploit has a `payload_db` command.
 
 ```
-Usage: payloads_db <option> [arguments]
+Usage: payload_db <option> [arguments]
 
   -l, --list                        List all connected payload databases.
   -d, --disconnect <name>           Disconnect specified payload database.
@@ -81,10 +81,10 @@ Usage: payloads_db <option> [arguments]
 
 ### Listing Payload Databases
 
-For getting a list of payload databases, use `payloads_db -l`.
+For getting a list of payload databases, use `payload_db -l`.
 
 ```
-(hsf)> payloads_db -l
+(hsf)> payload_db -l
 
 Connected Payload Databases:
  
@@ -97,20 +97,20 @@ Connected Payload Databases:
 
 ### Disconnecting Payload Database
 
-To disconnect specified payload database, use `payloads_db -d <name>`
+To disconnect specified payload database, use `payload_db -d <name>`
 
 ### Connecting Payload Database
 
-To connect specified payload database, use `payloads_db -c <name> <path>`
+To connect specified payload database, use `payload_db -c <name> <path>`
 
 ### Building Payload Database
 
-To build a payload database, you should use `payloads_db -b <path> <output_path>`, where `<path>` is the path to the directory containing your payloads (like `hatsploit/payloads`) and `<output_path>` is the path output generated module to.
+To build a payload database, you should use `payload_db -b <path> <output_path>`, where `<path>` is the path to the directory containing your payloads (like `hatsploit/payloads`) and `<output_path>` is the path output generated module to.
 
 ```
-(hsf)> payloads_db -b /Users/enty8080/payloads /Users/enty8080/payloads.json
-(hsf)> payloads_db -c my_payloads /Users/enty8080/payloads.json
-(hsf)> payloads_db -l
+(hsf)> payload_db -b /Users/enty8080/payloads /Users/enty8080/payloads.json
+(hsf)> payload_db -c my_payloads /Users/enty8080/payloads.json
+(hsf)> payload_db -l
 
 Connected Payload Databases:
 
@@ -124,10 +124,10 @@ Connected Payload Databases:
 
 ## Managing Plugin Databases
 
-For managing plugin databases, HatSploit has a `plugins_db` command.
+For managing plugin databases, HatSploit has a `plugin_db` command.
 
 ```
-Usage: plugins_db <option> [arguments]
+Usage: plugin_db <option> [arguments]
 
   -l, --list                        List all connected plugin databases.
   -d, --disconnect <name>           Disconnect specified plugin database.
@@ -137,10 +137,10 @@ Usage: plugins_db <option> [arguments]
 
 ### Listing Plugin Databases
 
-For getting a list of plugin databases, use `plugins_db -l`.
+For getting a list of plugin databases, use `plugin_db -l`.
 
 ```
-(hsf)> plugins_db -l
+(hsf)> plugin_db -l
 
 Connected Plugin Databases:
  
@@ -153,20 +153,20 @@ Connected Plugin Databases:
 
 ### Disconnecting Plugin Database
 
-To disconnect specified plugin database, use `plugins_db -d <name>`
+To disconnect specified plugin database, use `plugin_db -d <name>`
 
 ### Connecting Plugin Database
 
-To connect specified plugin database, use `plugins_db -c <name> <path>`
+To connect specified plugin database, use `plugin_db -c <name> <path>`
 
 ### Building Plugin Database
 
-To build a plugin database, you should use `plugins_db -b <path> <output_path>`, where `<path>` is the path to the directory containing your plugins (like `hatsploit/plugins`) and `<output_path>` is the path output generated module to.
+To build a plugin database, you should use `plugin_db -b <path> <output_path>`, where `<path>` is the path to the directory containing your plugins (like `hatsploit/plugins`) and `<output_path>` is the path output generated module to.
 
 ```
-(hsf)> plugins_db -b /Users/enty8080/plugins /Users/enty8080/plugins.json
-(hsf)> plugins_db -c my_plugins /Users/enty8080/plugins.json
-(hsf)> plugins_db -l
+(hsf)> plugin_db -b /Users/enty8080/plugins /Users/enty8080/plugins.json
+(hsf)> plugin_db -c my_plugins /Users/enty8080/plugins.json
+(hsf)> plugin_db -l
 
 Connected Plugin Databases:
 

@@ -51,14 +51,14 @@ Usage: search [option] [<keyword>]
 
 ## Database Commands
 
-[`modules_db`](#modules_db) | [`payloads_db`](#payloads_db) | [`plugins_db`](#plugins_db)
+[`module_db`](#module_db) | [`payload_db`](#payload_db) | [`plugin_db`](#plugin_db)
 
-### `modules_db`
+### `module_db`
 
 Manage module databases.
 
 ```
-Usage: modules_db <option> [arguments]
+Usage: module_db <option> [arguments]
 
   -l, --list                        List all connected module databases.
   -d, --disconnect <name>           Disconnect specified module database.
@@ -66,12 +66,12 @@ Usage: modules_db <option> [arguments]
   -b, --build <path> <output_path>  Build module database from modules path.
 ```
 
-### `payloads_db`
+### `payload_db`
 
 Manage payload databases.
 
 ```
-Usage: payloads_db <option> [arguments]
+Usage: payload_db <option> [arguments]
 
   -l, --list                        List all connected payload databases.
   -d, --disconnect <name>           Disconnect specified payload database.
@@ -79,12 +79,12 @@ Usage: payloads_db <option> [arguments]
   -b, --build <path> <output_path>  Build payload database from payloads path.
 ```
 
-### `plugins_db`
+### `plugin_db`
 
 Manage plugin databases.
 
 ```
-Usage: plugins_db <option> [arguments]
+Usage: plugin_db <option> [arguments]
 
   -l, --list                        List all connected plugin databases.
   -d, --disconnect <name>           Disconnect specified plugin database.
