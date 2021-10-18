@@ -33,7 +33,6 @@ class HatSploitModule(Module):
     }
 
     payload = {
-        'Description': "",
         'Value': "",
         'Categories': None,
         'Architectures': None,
@@ -76,7 +75,6 @@ If you want your module to have payload (or give the user the ability to set its
 
 ```python
 payload = {
-    'Description': "Payload to use.",
     'Value': "unix/generic/netcat_reverse_tcp",
     'Categories': None,
     'Architectures': None,
@@ -89,7 +87,6 @@ payload = {
 
 Payload requires these values to be set:
 
-* **Description** - `PAYLOAD` option description.
 * **Value** - Default payload used by module (**optional**).
 * **Categories** - Supported payload categories (in array, or if all supported - `None`).
 * **Architectures** - Supported payload architectures (in array, or if all supported - `None`).
