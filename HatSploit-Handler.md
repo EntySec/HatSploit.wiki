@@ -12,7 +12,7 @@ If the payload is set correctly and `BLINDER` contains `no` value, so the handle
 
 There are HatSploit Handler API for handling sessions, you should include it into your module's code:
 
-```
+```python3
 def handle_session(self, host=None, port=None, sender=None, args=[],
                    delim=';', location='/tmp', timeout=10, method=None,
                    manual=False, post="printf", linemax=100):
@@ -21,7 +21,7 @@ def handle_session(self, host=None, port=None, sender=None, args=[],
 
 For example if module has payload:
 
-```
+```python3
 payload = {
     'Value': "linux/mipsbe/shell_reverse_tcp",
     'Categories': None,
@@ -40,7 +40,7 @@ payload = {
 
 So the handler can be:
 
-```
+```python3
 self.handle_session(
     host=remote_host,    # Target remote host
 
