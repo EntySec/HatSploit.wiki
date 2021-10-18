@@ -110,7 +110,7 @@ Options requires these values to be set:
     * `session` - Session.
 * **Required** - Option required or not `True` or `False`.
 
-**NOTE**: `PAYLOAD`, `LHOST`, `LPORT`, `RBPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your payload.
+**NOTE**: `PAYLOAD`, `LHOST`, `LPORT`, `RBPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your payload (you can read more about these reserved options here - [[HatSploit Handler]]).
 
 ## Payload Return Parameters
 
