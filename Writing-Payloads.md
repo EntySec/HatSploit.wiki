@@ -110,9 +110,11 @@ Options requires these values to be set:
     * `session` - Session.
 * **Required** - Option required or not `True` or `False`.
 
+**NOTE**: `PAYLOAD`, `LHOST`, `LPORT`, `RBPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your payload.
+
 ## Payload Return Parameters
 
-Payload can return just payload single value:
+The payload can return just payload single value:
 
 ```python3
 return payload
