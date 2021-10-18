@@ -72,7 +72,7 @@ You can remove the `commands` section if you do not want your module to bring ne
 
 ## About Adding Payload
 
-If you want your module to has payload (or give user an ability to set its own payload), then you should add `payload` section:
+If you want your module to have payload (or give the user the ability to set its own payload), then you should add the `payload` section:
 
 ```python
 payload = {
@@ -152,9 +152,11 @@ Options requires these values to be set:
     * `session` - Session.
 * **Required** - Option required or not `True` or `False`.
 
+**NOTE**: `PAYLOAD`, `LHOST`, `LPORT`, `RBPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your module.
+
 ## About Adding Commands
 
-If you want your module to bring any new commands to HatSploit module interface you can add them to the `commands` variable, you can add an unlimited count of commands if you want. Commands have category and name, so you can not add two similar commands to custom categories. Commands being declared like this:
+If you want your module to bring any new commands to the HatSploit module interface you can add them to the `commands` variable, you can add an unlimited count of commands if you want. Commands have category and name, so you can not add two similar commands to custom categories. Commands being declared like this:
 
 ```python
 commands = {
@@ -187,4 +189,4 @@ Command requires these values to be set:
 * **Usage** - Command usage to display in **MinArgs** not full.
 * **MinArgs** - Minimum count of arguments needed by commands.
 
-**NOTE:** Commands added from module will be available only if module used.
+**NOTE:** Commands added from the module will be available only if the module is used.
