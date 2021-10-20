@@ -1,4 +1,4 @@
-So, yeah, HatSploit is not for trolling, but for learning something new from the vulnerabilities world. Sometimes we want to enjoy something, and why not at this time?
+So, yeah, HatSploit is not for trolling, but for learning something new from the vulnerabilities world. Sometimes we want to enjoy something, and why not this time?
 
 ## How it Started
 
@@ -31,7 +31,7 @@ class HatSploitPayload(Payload):
         ],
         'Architecture': "x64",
         'Platform': "macos",
-        'Risk': "low",
+        'Rank': "low",
         'Type': "one_side"
     }
 
