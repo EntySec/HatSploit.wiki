@@ -29,7 +29,7 @@ class HatSploitModule(Module):
             ''
         ],
         'Platform': "",
-        'Risk': ""
+        'Rank': ""
     }
 
     payload = {
