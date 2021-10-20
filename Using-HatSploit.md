@@ -17,7 +17,7 @@ After this, HatSploit will ask you to build base databases (for learning about d
 After all these setup steps completed, the main HatSploit interface appears.
 
 ```
-
+ 
   IIIIII     dTb.dTb
     II      4'  v  'B        ____     __
     II      6.     .P       |    \.-``  )
@@ -25,11 +25,11 @@ After all these setup steps completed, the main HatSploit interface appears.
     II       'T; ;P'     .-`'---``_.'
   IIIIII      'YvP'      (__...--``
  
-    --=( HatSploit Framework 2.0.0 Original
+    --=( HatSploit Framework 4.0.1
 --==--=( Developed by EntySec (https://entysec.netlify.app/)
-    --=( 49 modules | 30 payloads | 1 plugins
+    --=( 60 modules | 33 payloads | 1 plugins
 
-HatSploit Tip: Run exec to execute system commands
+HatSploit Tip: Want to add your plugin database? Just use plugin_db -c
  
 (hsf)> 
 ```
