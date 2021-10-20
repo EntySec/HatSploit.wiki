@@ -13,7 +13,7 @@ Module Options (exploit/windows/handler/mshta_reverse_http):
  
     Option     Value                                     Required    Description                            
     ------     -----                                     --------    -----------                            
-    FOREVER    no                                        no          Start listener forever.                
+    BLINDER    no                                        yes         Use Blinder.                           
     LHOST      0.0.0.0                                   yes         Local host to listen on.               
     LPORT      8888                                      yes         Local port to listen on.               
     PAYLOAD    windows/generic/powershell_reverse_tcp    yes         Payload to use.                        
