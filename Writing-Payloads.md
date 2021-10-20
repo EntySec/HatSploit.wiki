@@ -31,7 +31,7 @@ class HatSploitPayload(Payload):
         ],
         'Architecture': "",
         'Platform': "",
-        'Risk': "",
+        'Rank': "",
         'Type': ""
     }
 
