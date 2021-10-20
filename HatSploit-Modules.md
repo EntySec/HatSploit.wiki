@@ -26,7 +26,7 @@ Also, to get module information, HatSploit uses the `info` command. In this guid
        Module: auxiliary/multi/scanner/port_scanner
       Authors: Ivan Nikolsky (enty8080)
   Description: Scan host for opened ports.
-         Risk: low
+         Rank: low
  
 (hsf)> 
 ```
@@ -38,7 +38,7 @@ Possible module information can contain these sections:
 * `Authors` - module authors.
 * `Description` - module description.
 * `Comments` - module comments. (**optional**)
-* `Risk` - module risk. (low, medium, high)
+* `Rank` - module rank. (low, medium, high)
 
 So, let's use it and scan ports on some target.
 
