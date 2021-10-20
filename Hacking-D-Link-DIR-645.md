@@ -13,7 +13,7 @@ Module Options (exploit/unix/dlink/hedwig_code_execution):
  
     Option     Value                             Required    Description                        
     ------     -----                             --------    -----------                        
-    BLINDER    no                                no          Use Blinder instead of payload.    
+    BLINDER    no                                yes         Use Blinder instead of payload.    
     LHOST      0.0.0.0                           yes         Local host to listen on.           
     LPORT      8888                              yes         Local port to listen on.           
     PAYLOAD    linux/mipsle/shell_reverse_tcp    yes         Payload to use.                    
