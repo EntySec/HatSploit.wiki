@@ -8,7 +8,7 @@ After you wrote your module that should spawn session after successful exploitat
 
 There is an option in every module with payload support - `BLINDER`, if it is set, then no session will be handled, but the module will send raw commands to the target (blind command injection).
 
-If the payload is set correctly and `BLINDER` contains `no` value, so the handler will send the specified payload to target, execute it and catch connection (or connect to in case of bind TCP payload).
+If the payload is set correctly and `BLINDER` contains `no` value, so the handler will send the specified payload to target, execute it and catch connection (or connect to in case of bind tcp payload).
 
 There are HatSploit Handler API for handling sessions, you should include it into your module's code:
 
