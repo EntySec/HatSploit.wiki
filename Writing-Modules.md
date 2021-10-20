@@ -176,7 +176,7 @@ And in the module's code, you should create functions:
 def command1(self, argc, argv):
     print("Argument given: " + argv[0])
 
-def command1(self, argc, argv):
+def command2(self, argc, argv):
     print("No args required.")
 ```
 
