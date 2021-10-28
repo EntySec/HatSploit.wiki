@@ -81,7 +81,7 @@ Opened Sessions:
 (hsf: exploit: TCP 32764 Backdoor Remote Code Execution)> sessions -i 0
 [*] Interacting with session 0...
 [+] Interactive connection spawned!
-[i] Type commands below.
+[i] Type quit to stop interaction.
 
 ash -i
 ash: can't access tty; job control turned off
