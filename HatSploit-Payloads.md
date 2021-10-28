@@ -71,7 +71,7 @@ Let's run this module and wait for reverse shell connections after the connectio
 (hsf: exploit: Reverse TCP Handler)> sessions -i 0
 [*] Interacting with session 0...
 [+] Interactive connection spawned!
-[i] Type commands below.
+[i] Type quit to stop interaction.
 
 sh -i
 sh: no job control in this shell
