@@ -60,7 +60,7 @@ Opened Sessions:
 (hsf: exploit: D-Link hedwig Remote Code Execution)> sessions -i 0
 [*] Interacting with session 0...
 [+] Interactive connection spawned!
-[i] Type commands below.
+[i] Type quit to stop interaction.
 
 ash -i
 
