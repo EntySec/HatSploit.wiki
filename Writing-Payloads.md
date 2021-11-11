@@ -112,6 +112,21 @@ Options requires these values to be set:
 
 **NOTE**: `PAYLOAD`, `LHOST`, `LPORT`, `RBPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your payload (you can read more about these reserved options here - [[HatSploit Handler]]).
 
+## Setting Payload Parameters
+
+Payload has two parameters - `Session` (Session wrapper) and `Args` (Payload executable command-line arguments).
+
+To set them, you should include this code to your payload:
+
+```python
+payload = {
+    'Args': None,
+    'Session': None
+}
+```
+
+**NOTE:** You should not set them, because they are already set by default, set them only if your payload requires a custom session wrapper or arguments.
+
 ## Payload Return Parameters
 
 The payload can return just payload single value:
