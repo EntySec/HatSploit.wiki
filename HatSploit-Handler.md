@@ -15,7 +15,7 @@ There are HatSploit Handler API for handling sessions, you should include it int
 ```python3
 def handle_session(self, host=None, port=None, sender=None, args=[],
                    delim=';', location='/tmp', timeout=10, method=None,
-                   manual=False, post="printf", linemax=100):
+                   manual=False, post="printf", linemax=100, ensure=False):
 
 ```
 
