@@ -36,7 +36,7 @@ HatSploit Tip: Want to add your plugin database? Just use plugin_db -c
 
 ## Using Commands
 
-HatSploit has various commands for interacting with its function, you can type `help` for getting a list of these commands. After doing this, you will see a description for each of them.
+HatSploit has various commands for interacting with its function, you can type `help` or `?` for getting a list of these commands. After doing this, you will see a description for each of them.
 
 ```
 (hsf)> help
