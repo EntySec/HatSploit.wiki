@@ -54,6 +54,8 @@ Core Commands:
 
 HatSploit Framework interface has special functions:
 
+* `?` is used to show all loaded interface commands.
+
 * `!` is used to execute system command.
 
 ```
