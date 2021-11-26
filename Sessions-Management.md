@@ -5,9 +5,11 @@ For managing sessions, HatSploit has a `sessions` command.
 ```
 Usage: sessions <option> [arguments]
 
-  -l, --list                   List all opened sessions.
-  -i, --interact <session_id>  Interact with specified session.
-  -c, --close <session_id>     Close specified session.
+  -l, --list                                              List all opened sessions.
+  -i, --interact <session_id>                             Interact with specified session.
+  -d, --download <session_id> <remote_file> <local_path>  Download file from session.
+  -u, --upload <session_id> <local_file> <remote_path>    Upload file to session.
+  -c, --close <session_id>                                Close specified session.
 ```
 
 Sessions have an id, platform, type, host, and port. Type can be for example `shell` (simple shell connection). Platforms can be for example `macos` or `windows` or also `iphoneos`. Host and port are connected.
