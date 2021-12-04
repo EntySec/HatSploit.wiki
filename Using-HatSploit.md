@@ -56,7 +56,9 @@ HatSploit Framework interface has special functions:
 
 * `?` is used to show all loaded interface commands.
 
-* `!` is used to execute system command.
+* `&` is used to execute commands in the background.
+
+* `!` is used to execute system commands.
 
 ```
 (hsf)> !whoami
