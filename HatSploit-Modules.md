@@ -12,9 +12,11 @@ For using modules, HatSploit has its own `use` command with pretty simple usage.
 
 ```
 (hsf)> use
-Usage: use <module>
+Usage: use <module|number>
 (hfs)>
 ```
+
+**NOTE:** You can use the module by its number from `search` or `show`.
 
 Also, to get module information, HatSploit uses the `info` command. In this guide, we will use the `auxiliary/multi/scanner/port_scanner` module as an example.
 
