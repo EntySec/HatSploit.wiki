@@ -10,11 +10,13 @@ First, we'll try to load the first HatSploit fun plugin - `cowsay`. For this pur
 
 ```
 (hsf)> load
-Usage: load <plugin>
+Usage: load <plugin|number>
 (hsf)>
 ```
 
-After loading `cowsay` plugin, this cow will appear.
+**NOTE:** You can load the plugin by its number from `search` or `show` lists.
+
+After loading the `cowsay` plugin, this cow will appear.
 
 ```
 (hsf)> load cowsay
@@ -64,8 +66,9 @@ Executing the new command `cowsay` with the argument `HatSploit is Great` will g
 To free space, you can unload the loaded plugin, just use the `unload` command.
 
 ```
-(hsf)> unload cowsay
-[*] Unloading cowsay plugin...
-[+] Successfully unloaded cowsay plugin!
+(hsf)> unload
+Usage: unload <plugin|number>
 (hsf)>
 ```
+
+**NOTE:** You can unload the plugin by its number from `search` or `show` lists.
