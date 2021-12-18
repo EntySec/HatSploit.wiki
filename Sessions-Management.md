@@ -12,7 +12,7 @@ Usage: sessions <option> [arguments]
   -c, --close <session_id>                                Close specified session.
 ```
 
-Sessions have an id, platform, type, host, and port. Type can be for example `shell` (simple shell connection). Platforms can be for example `macos` or `windows` or also `iphoneos`. Host and port are connected.
+Sessions have an id, platform, type, host, and port. Type can be for example `shell` (simple shell connection). Platforms can be for example `macos` or `windows` or also `apple_ios`. Host and port are connected.
 
 ## Opening Session
 
