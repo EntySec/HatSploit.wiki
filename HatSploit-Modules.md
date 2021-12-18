@@ -70,8 +70,10 @@ Set required options and start scanning. For running module HatSploit has the co
 
 ```
 (hsf: auxiliary: Port Scanner)> run
+
 [*] Scanning 127.0.0.1...
 [+] 127.0.0.1/65134 - opened
+[+] Auxiliary module completed!
 (hsf: auxiliary: Port Scanner)>
 ```
 
