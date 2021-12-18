@@ -16,7 +16,7 @@ Usage: use <module|number>
 (hfs)>
 ```
 
-**NOTE:** You can use the module by its number from `search` or `show`.
+**NOTE:** You can use the module by its number from `search` or `show` lists.
 
 Also, to get module information, HatSploit uses the `info` command. In this guide, we will use the `auxiliary/multi/scanner/port_scanner` module as an example.
 
