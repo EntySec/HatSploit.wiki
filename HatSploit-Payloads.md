@@ -15,7 +15,9 @@ For learning how to write HatSploit payloads: [[Writing Payloads]]
 
 ## Using Payload
 
-For using payload with a module, you should not use the `use` command or something like this, just do `set PAYLOAD <payload>` if the module has a `PAYLOAD` option available (get a list of module options - `show options`).
+For using payload with a module, you should not use the `use` command or something like this, just do `set PAYLOAD <payload|number>` if the module has a `PAYLOAD` option available (get a list of module options - `show options`).
+
+**NOTE:** You can set payload by its number after `search` or `show`.
 
 ```
 (hsf)> use exploit/unix/handler/reverse_tcp
