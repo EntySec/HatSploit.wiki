@@ -25,9 +25,6 @@ class HatSploitModule(Module):
             ''
         ],
         'Description': "",
-        'Comments': [
-            ''
-        ],
         'Platform': "",
         'Rank': ""
     }
