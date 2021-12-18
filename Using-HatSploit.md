@@ -68,6 +68,12 @@ enty8080
 (hsf)>
 ```
 
+* `:` is used to execute commands from file ([[HatSploit Script]]).
+
+```
+(hsf)> :/home/user/script.hsf
+```
+
 * `#` is used for commenting.
 
 ```
@@ -101,6 +107,10 @@ optional arguments:
   --no-exit             Do not exit after script execution.
   --no-startup          Do not execute startup.hsf file.
 ```
+
+## HatSploit Startup file
+
+HatSploit startup file contains all commands that should be executed on startup. It is placed in the HatSploit workplace - `~/.hsf/startup.hsf` ([[HatSploit Script]]).
 
 ## HatSploit Structure
 
