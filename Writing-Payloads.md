@@ -26,9 +26,6 @@ class HatSploitPayload(Payload):
             ''
         ],
         'Description': "",
-        'Comments': [
-            ''
-        ],
         'Architecture': "",
         'Platform': "",
         'Rank': "",
