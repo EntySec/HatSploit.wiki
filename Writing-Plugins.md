@@ -23,10 +23,7 @@ class HatSploitPlugin(Plugin):
         'Authors': [
             ''
         ],
-        'Description': "",
-        'Comments': [
-            ''
-        ]
+        'Description': ""
     }
 
     commands = { # add new command
