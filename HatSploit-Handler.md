@@ -12,16 +12,41 @@ If the payload is set correctly and `BLINDER` contains `no` value, so the handle
 
 There are HatSploit Handler API for handling sessions, you should include it into your module's code:
 
-```python3
-def handle_session(self, host=None, port=None, sender=None, args=[],
-                   delim=';', location='/tmp', timeout=10, method=None,
-                   manual=False, post="printf", linemax=100, ensure=False):
-
+```python
+def module_handler(self, host=None, sender=None, args=[], delim=';', location='/tmp',
+                   method='auto', timeout=None, linemax=100, ensure=False):
 ```
 
-For example if module has payload:
+* `host` - Remote host (target's host if exist).
+* `sender` - Command sender (function which sends commands to target).
 
-```python3
+Command sender should be a function that sends commands to the target, for example:
+
+```python
+def exploit(self, remote_host, remote_port, command):
+    pass
+```
+
+**NOTE:** `command` should be the last argument.
+
+* `args` - Command sender arguments.
+
+For the sample function below:
+
+```python
+args=[remote_host, remote_port]
+```
+
+* `delim` - Delimiter between commands.
+* `location` - Location where the handler can drop executables.
+* `method` - Post method (leave `auto` to make handler detect method automatically).
+* `timeout` - Timeout waiting for the session to open.
+* `linemax` - Length of command.
+* `ensure` - Maximize the size of the payload stage if needed.
+
+For example, if the module has payload:
+
+```python
 payload = {
     'Value': "linux/mipsbe/shell_reverse_tcp",
     'Categories': None,
@@ -40,14 +65,14 @@ payload = {
 
 So the handler can be:
 
-```python3
-self.handle_session(
-    host=remote_host,    # Target remote host
+```python
+self.module_handler(
+    host=remote_host,
 
-    post="echo",         # Post method (can be `echo`, `printf`, `wget` and `raw`)
-    delim="&&",          # Delimiter between commands (can be `||`, `&&` or `;`)
+    method="echo",
+    delim="&&",
 
-    sender=self.exploit, # Function that sends commands to target
-    args=[remote_host]   # Function arguments
+    sender=self.exploit,
+    args=[remote_host]
 )
 ```
