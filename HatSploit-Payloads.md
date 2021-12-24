@@ -63,7 +63,7 @@ Payload Options (unix/generic/bash_reverse_tcp):
 Let's run this module and wait for reverse shell connections after the connection will be accepted, the module will send our configured payload to a target.
 
 ```
-(hsf: exploit: Reverse TCP Handler)> run -j
+(hsf: exploit: Reverse TCP Handler)> run
 
 [*] Starting TCP listener on port 8888...
 [*] Establishing connection (127.0.0.1:49506 -> 0.0.0.0:8888)...
