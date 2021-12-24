@@ -19,24 +19,22 @@ Sessions have an id, platform, type, host, and port. Type can be for example `sh
 You cannot open a session manually, you can just use a module that handles a session after execution, for example, `exploit/unix/handler/reverse_tcp`.
 
 ```
-(hsf: exploit: Reverse TCP Handler)> run -j
-[*] Running module as a background job...
-[i] Module started as a background job 0.
+(hsf: exploit: Reverse TCP Handler)> run
 
 [*] Starting TCP listener on port 8888...
-[*] Establishing connection (127.0.0.1:49506 -> 0.0.0.0:8888)...
-[*] Sending command payload stage...  
+[*] Establishing connection (192.168.2.113:49276 -> 0.0.0.0:8888)...
+[*] Sending command payload stage...
 [*] Starting TCP listener on port 8888...
-[*] Establishing connection (192.168.1.95:49507 -> 0.0.0.0:8888)...
-[+] Shell session 0 opened at 2021-12-18 15:05:23 CET!
-[+] Exploit module completed!         
+[*] Establishing connection (192.168.2.113:49277 -> 0.0.0.0:8888)...
+[+] Shell session 0 opened at 2021-12-24 01:38:23 CET!
+[+] Exploit module completed!
 (hsf: exploit: Reverse TCP Handler)> sessions -l
  
 Opened Sessions:
  
-    ID    Platform    Type     Host            Port    
-    --    --------    ----     ----            ----    
-    0     unix        shell    192.168.1.95    8888    
+    ID    Platform    Architecture    Type     Host             Port    
+    --    --------    ------------    ----     ----             ----    
+    0     unix        generic         shell    192.168.2.113    8888    
  
 (hsf: exploit: Reverse TCP Handler)>
 ```
@@ -50,10 +48,9 @@ For getting a list of all opened sessions, you can use `sessions -l`.
  
 Opened Sessions:
  
-    ID    Platform    Type     Host            Port    
-    --    --------    ----     ----            ----    
-    0     unix        shell    192.168.1.95    8888    
-    1     macos       shell    192.168.1.95    8888    
+    ID    Platform    Architecture    Type     Host             Port    
+    --    --------    ------------    ----     ----             ----    
+    0     unix        generic         shell    192.168.2.113    8888    
  
 (hsf: exploit: Reverse TCP Handler)>
 ```
