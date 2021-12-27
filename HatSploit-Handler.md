@@ -13,8 +13,8 @@ If the payload is set correctly and `BLINDER` contains `no` value, so the handle
 There are HatSploit Handler API for handling sessions, you should include it into your module's code:
 
 ```python
-def module_handler(self, host=None, sender=None, args=[], delim=';', location='/tmp',
-                   method='auto', timeout=None, linemax=100, ensure=False):
+def module_handler(self, host=None, sender=None, args=[], concat=None, location=None,
+                   background=None, method=None, timeout=None, linemax=100, ensure=False):
 ```
 
 * `host` - Remote host (target's host if exist).
@@ -37,8 +37,9 @@ For the sample function below:
 args=[remote_host, remote_port]
 ```
 
-* `delim` - Delimiter between commands.
+* `concat` - Concatenate operator.
 * `location` - Location where the handler can drop executables.
+* `background` - Background operator.
 * `method` - Post method (leave `auto` to make handler detect method automatically).
 * `timeout` - Timeout waiting for the session to open.
 * `linemax` - Length of command.
@@ -70,7 +71,7 @@ self.module_handler(
     host=remote_host,
 
     method="echo",
-    delim="&&",
+    concat="&&",
 
     sender=self.exploit,
     args=[remote_host]
