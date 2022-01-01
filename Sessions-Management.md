@@ -10,6 +10,7 @@ Usage: sessions <option> [arguments]
   -d, --download <session_id> <remote_file> <local_path>  Download file from session.
   -u, --upload <session_id> <local_file> <remote_path>    Upload file to session.
   -c, --close <session_id>                                Close specified session.
+  --auto-interaction [on|off]                             Interact with session after opening.
 ```
 
 Sessions have an id, platform, type, host, and port. Type can be for example `shell` (simple shell connection). Platforms can be for example `macos` or `windows` or also `apple_ios`. Host and port are connected.
@@ -66,7 +67,6 @@ To interact with session, you can use `sessions -i <session_id>`.
 ```
 (hsf: exploit: Reverse TCP Handler)> sessions -i 0
 [*] Interacting with session 0...
-[+] Interactive connection spawned!
 [i] Type quit to stop interaction.
 
 sh -i
