@@ -20,6 +20,7 @@ from hatsploit.lib.plugin import Plugin
 class HatSploitPlugin(Plugin):
     details = {
         'Name': "",
+        'Plugin': "",
         'Authors': [
             ''
         ],
