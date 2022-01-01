@@ -64,7 +64,6 @@ Opened Sessions:
  
 (hsf: exploit: Windows mshta.exe Reverse HTTP Handler)> sessions -i 0
 [*] Interacting with session 0...
-[+] Interactive connection spawned!
 [i] Type quit to stop interaction.
 
 Microsoft Windows [Version 6.1.7601]
