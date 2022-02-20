@@ -5,8 +5,8 @@ HatSploit has the ability to execute interface commands from the given file.
 I'll create `port_scan.hsf` file, it will be a HatSploit script that scans all opened ports on `127.0.0.1`.
 
 ```assembly
-use auxiliary/multi/scanner/port_scanner
-    set rhost 127.0.0.1
+use auxiliary/generic/scanner/port_scanner
+    set host 127.0.0.1
 run
 ```
 
