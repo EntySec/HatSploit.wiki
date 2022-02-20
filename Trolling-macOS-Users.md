@@ -80,7 +80,7 @@ So why not use this for trolling?
 
 ## Setting Up
 
-First, we need to configure HatSploit to handle tcp connections, for this, we will use `exploit/unix/handler/reverse_tcp`.
+First, we need to configure HatSploit to handle tcp connections, for this, we will use `exploit/generic/handler/reverse_tcp`.
 
 ```
 (hsf)> use exploit/generic/handler/reverse_tcp
