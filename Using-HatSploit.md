@@ -17,20 +17,27 @@ After this, HatSploit will ask you to build base databases (for learning about d
 After all these setup steps completed, the main HatSploit interface appears.
 
 ```
- 
-  IIIIII     dTb.dTb
-    II      4'  v  'B        ____     __
-    II      6.     .P       |    \.-``  )
-    II      'T;. .;P'       |---``\  _.'
-    II       'T; ;P'     .-`'---``_.'
-  IIIIII      'YvP'      (__...--``
- 
-    --=( HatSploit Framework 4.0.1
---==--=( Developed by EntySec (https://entysec.netlify.app/)
-    --=( 60 modules | 33 payloads | 1 plugins
+         █▀▀▀▀▀█ ▀▀▀█▄ ▀   █▀▀▀▀▀█
+         █ ███ █  ▀▄█▄█ ▄▄ █ ███ █
+         █ ▀▀▀ █  ▄▀██ █ ▄ █ ▀▀▀ █
+         ▀▀▀▀▀▀▀ █▄▀ █▄▀ █ ▀▀▀▀▀▀▀
+         ▀█▄▀█▄▀▄▄▀▄▄  ▀█ ▄▀▄▄▄▄▄▀
+         ▀   ▀ ▀▄ ▀ ██  ▀█▄█▀▀█▄▄█
+         █ ▀█ ▄▀▄█▀██  ▄▄█▄▀▀▄  ▄▀
+         █▀▀▄▄█▀   ▄ ▄▀██ ▄▀▀ ▀█▀█
+         ▀ ▀   ▀▀▄▄▄▀▀█  █▀▀▀█ ▀█
+         █▀▀▀▀▀█  ▀▄█▀█▀▄█ ▀ █▀  █
+         █ ███ █ ██ ██ █▀███▀▀█ █▄
+         █ ▀▀▀ █ ▄███▄▀  ▀▄▄██ ███
+         ▀▀▀▀▀▀▀ ▀▀▀     ▀▀▀  ▀  ▀
+       http://hatsploit.netlify.app/
 
-HatSploit Tip: Want to add your plugin database? Just use plugin_db -c
+    --=( HatSploit Framework 5.0.0
+--==--=( Developed by EntySec (https://entysec.netlify.app/)
+    --=( 66 modules | 51 payloads | 2 plugins
  
+HatSploit Tip: Run exec to execute system commands
+
 (hsf)> 
 ```
 
@@ -39,8 +46,6 @@ HatSploit Tip: Want to add your plugin database? Just use plugin_db -c
 HatSploit has various commands for interacting with its function, you can type `help` or `?` for getting a list of these commands. After doing this, you will see a description for each of them.
 
 ```
-(hsf)> help
- 
 Core Commands:
  
     Command    Description                              
@@ -49,7 +54,7 @@ Core Commands:
     exit       Exit HatSploit Framework.                
     help       Show available commands.                 
     search     Search payloads, modules and plugins.    
-    show       Show specified information.
+    show       Show specified information.              
 ```
 
 HatSploit Framework interface has special functions:
