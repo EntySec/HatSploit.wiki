@@ -148,7 +148,7 @@ Options requires these values to be set:
     * `session` - Session.
 * **Required** - Option required or not `True` or `False`.
 
-**NOTE**: `PAYLOAD`, `LHOST`, `LPORT`, `RBPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your module (you can read more about these reserved options here - [[HatSploit Handler]]).
+**NOTE**: `PAYLOAD`, `LHOST`, `LPORT`, `RBPORT`, `RBHOST`, `RHOST`, `RPORT`, `BPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your module (you can read more about these reserved options here - [[HatSploit Handler]]).
 
 ## About Adding Commands
 
@@ -189,5 +189,6 @@ Command requires these values to be set:
 * **Description** - Command description.
 * **Usage** - Command usage to display in **MinArgs** not full.
 * **MinArgs** - Minimum count of arguments needed by commands.
+* **Options** - (**optional**) Command options configuration.
 
 **NOTE:** Commands added from the module will be available only if the module is used.
