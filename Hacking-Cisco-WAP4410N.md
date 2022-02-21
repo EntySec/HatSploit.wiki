@@ -43,7 +43,7 @@ The module has `linux/mipsbe/shell_reverse_tcp` payload pre-configured, so we do
 
 Also we need to check target's endian, `little` - means `le` at the end of payload's platform, `big` - means `be` at the and of payload's platform. For example, for platform with `big` endian we use `linux/mipsbe/shell_reverse_tcp`, but for platform with `little` endian we use `linux/mipsle/shell_reverse_tcp`. Pretty easy!
 
-HatSploit's module `exploit/linux/multi/32764_code_execution` has command for this purpose - `get_endian`.
+HatSploit's module `exploit/linux/generic/32764_code_execution` has command for this purpose - `get_endian`.
 
 ```
 (hsf: exploit: TCP 32764 Backdoor Remote Code Execution)> get_endian 192.168.1.1
