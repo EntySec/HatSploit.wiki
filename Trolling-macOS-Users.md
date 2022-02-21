@@ -84,7 +84,6 @@ First, we need to configure HatSploit to handle tcp connections, for this, we wi
 
 ```
 (hsf)> use exploit/generic/handler/reverse_tcp
-[*] Using default payload unix/generic/bash_reverse_tcp...
 (hsf: exploit: Reverse TCP Handler)> set payload macos/x64/say
 [i] PAYLOAD ==> macos/x64/say
 (hsf: exploit: Reverse TCP Handler)>
