@@ -1,8 +1,8 @@
 There are three types of databases in the HatSploit Framework.
 
-* **2.** Module database - database containing information about modules.
-* **3.** Payload database - database containing information about payloads.
-* **1.** Plugin database - database containing information about plugins.
+* **1.** Module database - database containing information about modules.
+* **2.** Payload database - database containing information about payloads.
+* **3.** Plugin database - database containing information about plugins.
 
 ## Base Databases
 
