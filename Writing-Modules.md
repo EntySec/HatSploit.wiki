@@ -167,8 +167,7 @@ commands = {
     'command2': {
         'Description': "Module command2.",
         'Usage': "",
-        'MinArgs': 0,
-        'Options': {}
+        'MinArgs': 0
     }
 }
 ```
