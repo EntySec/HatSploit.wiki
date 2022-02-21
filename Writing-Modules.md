@@ -186,7 +186,7 @@ def command2(self, argc, argv):
 Command requires these values to be set:
 
 * **Description** - Command description.
-* **Usage** - Command usage to display in **MinArgs** not full.
+* **Usage** - Command usage to display.
 * **MinArgs** - Minimum count of arguments needed by commands.
 * **Options** - (**optional**) Command options configuration.
 
