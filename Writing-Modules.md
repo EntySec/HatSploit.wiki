@@ -27,6 +27,7 @@ class HatSploitModule(Module):
         'Description': "",
         'Platform': "",
         'Targets': {},
+        'References': {},
         'Rank': ""
     }
 
@@ -157,13 +158,17 @@ If you want your module to bring any new commands to the HatSploit module interf
 commands = {
     'command1': {
         'Description': "Command1 from Category1.",
-        'Usage': "command1 <something>",
-        'MinArgs': 1
+        'Usage': "command1 <option>",
+        'MinArgs': 1,
+        'Options': {
+            '-o': ['<argument>', "Just option."]
+        }
     },
     'command2': {
         'Description': "Command2 from Category2.",
         'Usage': "",
-        'MinArgs': 0
+        'MinArgs': 0,
+        'Options': {}
     }
 }
 ```
@@ -172,7 +177,8 @@ And in the module's code, you should create functions:
 
 ```python
 def command1(self, argc, argv):
-    print("Argument given: " + argv[0])
+    if argv[1] == '-o':
+        print("Option argument given: " + argv[2])
 
 def command2(self, argc, argv):
     print("No args required.")
