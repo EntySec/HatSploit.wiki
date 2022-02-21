@@ -157,7 +157,7 @@ If you want your module to bring any new commands to the HatSploit module interf
 ```python
 commands = {
     'command1': {
-        'Description': "Command1 from Category1.",
+        'Description': "Module command1.",
         'Usage': "command1 <option>",
         'MinArgs': 1,
         'Options': {
@@ -165,7 +165,7 @@ commands = {
         }
     },
     'command2': {
-        'Description': "Command2 from Category2.",
+        'Description': "Module command2.",
         'Usage': "",
         'MinArgs': 0,
         'Options': {}
