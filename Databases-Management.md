@@ -16,11 +16,15 @@ For managing module databases, HatSploit has a `module_db` command.
 
 ```
 Usage: module_db <option> [arguments]
-
-  -l, --list                        List all connected module databases.
-  -d, --disconnect <name>           Disconnect specified module database.
-  -c, --connect <name> <path>       Connect new module database.
-  -b, --build <path> <output_path>  Build module database from modules path.
+ 
+Options:
+ 
+    Option    Arguments               Description                                 
+    ------    ---------               -----------                                 
+    -l                                List all connected module databases.        
+    -d        <name>                  Disconnect specified module database.       
+    -c        <name> <path>           Connect new module database.                
+    -b        <path> <output_path>    Build module database from modules path.    
 ```
 
 ### Listing Module Databases
@@ -72,11 +76,15 @@ For managing payload databases, HatSploit has a `payload_db` command.
 
 ```
 Usage: payload_db <option> [arguments]
-
-  -l, --list                        List all connected payload databases.
-  -d, --disconnect <name>           Disconnect specified payload database.
-  -c, --connect <name> <path>       Connect new payload database.
-  -b, --build <path> <output_path>  Build payload database from payloads path.
+ 
+Options:
+ 
+    Option    Arguments               Description                                   
+    ------    ---------               -----------                                   
+    -l                                List all connected payload databases.         
+    -d        <name>                  Disconnect specified payload database.        
+    -c        <name> <path>           Connect new payload database.                 
+    -b        <path> <output_path>    Build payload database from payloads path.    
 ```
 
 ### Listing Payload Databases
@@ -128,11 +136,15 @@ For managing plugin databases, HatSploit has a `plugin_db` command.
 
 ```
 Usage: plugin_db <option> [arguments]
-
-  -l, --list                        List all connected plugin databases.
-  -d, --disconnect <name>           Disconnect specified plugin database.
-  -c, --connect <name> <path>       Connect new plugin database.
-  -b, --build <path> <output_path>  Build plugin database from plugins path.
+ 
+Options:
+ 
+    Option    Arguments               Description                                 
+    ------    ---------               -----------                                 
+    -l                                List all connected plugin databases.        
+    -d        <name>                  Disconnect specified plugin database.       
+    -c        <name> <path>           Connect new plugin database.                
+    -b        <path> <output_path>    Build plugin database from plugins path.    
 ```
 
 ### Listing Plugin Databases
