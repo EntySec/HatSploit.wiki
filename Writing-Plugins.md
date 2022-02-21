@@ -53,35 +53,36 @@ If you want your plugin to bring any new commands to HatSploit main interface yo
 
 ```python
 commands = {
-    'category1': {
-        'command1': {
-            'Description': "Command1 from Category1.",
-            'Usage': "command1 <something>",
-            'MinArgs': 1
+    'command1': {
+        'Description': "Module command1.",
+        'Usage': "command1 <option>",
+        'MinArgs': 1,
+        'Options': {
+            '-o': ['<argument>', "Just option."]
         }
     },
-    'category2': {
-        'command2': {
-            'Description': "Command2 from Category2.",
-            'Usage': "",
-            'MinArgs': 0
-        }
+    'command2': {
+        'Description': "Module command2.",
+        'Usage': "",
+        'MinArgs': 0
     }
 }
 ```
 
-And in the plugin's code, you should create functions:
+And in the module's code, you should create functions:
 
 ```python
 def command1(self, argc, argv):
-    print("Argument given: " + argv[0])
+    if argv[1] == '-o':
+        print("Option argument given: " + argv[2])
 
-def command1(self, argc, argv):
+def command2(self, argc, argv):
     print("No args required.")
 ```
 
 Command requires these values to be set:
 
 * **Description** - Command description.
-* **Usage** - Command usage to display in **MinArgs** not full.
+* **Usage** - Command usage to display.
 * **MinArgs** - Minimum count of arguments needed by commands.
+* **Options** - (**optional**) Command options configuration.
