@@ -92,8 +92,8 @@ Run options are options that you can select on startup via command-line argument
 
 ```
 usage: hsf [-h] [-c] [--check-modules] [--check-payloads] [--check-plugins]
-           [-u] [--rest-api] [--port PORT] [-s SCRIPT] [--no-exit]
-           [--no-startup]
+           [--rest-api] [--host HOST] [--port PORT] [--username USERNAME]
+           [--password PASSWORD] [-u] [-s SCRIPT] [--no-exit] [--no-startup]
 
 Modular penetration testing platform that enables you to write, test, and
 execute exploit code.
@@ -104,9 +104,12 @@ optional arguments:
   --check-modules       Check only base modules.
   --check-payloads      Check only base payloads.
   --check-plugins       Check only base plugins.
+  --rest-api            Start HatSploit REST API server.
+  --host HOST           HatSploit REST API server host. [default: 127.0.0.1]
+  --port PORT           HatSploit REST API server port. [default: 8008]
+  --username USERNAME   HatSploit REST API server username.
+  --password PASSWORD   HatSploit REST API server password.
   -u, --update          Update HatSploit Framework.
-  --rest-api            Run HatSploit with REST API.
-  --port PORT           HatSploit REST API port. [default: 8008]
   -s SCRIPT, --script SCRIPT
                         Execute HatSploit commands from script file.
   --no-exit             Do not exit after script execution.
