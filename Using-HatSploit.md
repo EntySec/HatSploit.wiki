@@ -54,7 +54,6 @@ Core Commands:
     exit       Exit HatSploit Framework.                
     help       Show available commands.                 
     search     Search payloads, modules and plugins.    
-    show       Show specified information.              
 ```
 
 HatSploit Framework interface has special functions:
