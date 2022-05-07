@@ -1,84 +1,54 @@
 ## About Modules
 
-HatSploit modules can be scanners, exploits, and other methods of attack, they can be simply used from HatSploit to exploit for example vulnerability in a camera, router, or some computer system.
+HatSploit modules are like the weapons. Just imagine a gun, just a regular gun and the HatSploit module represents this gun. It shots to the computer system's vulnerable place with the payload for instance. Modules can be different, for example scanners, exploits, post-exploitation tools. By the way, their main purpose it to provide an arsenal of cybersecurity guns.
 
-For example, `exploit/linux/nostromo/remote_code_execution` module exploits a vulnerability in Nostromo http server or ` auxiliary/generic/scanner/port_scanner` module just scans a specified host for opened ports.
+HatSploit modules can be listed by invoking `modules` command.
 
-For learning how to write HatSploit modules: [[Writing Modules]]
-
-## Use Module
-
-For using modules, HatSploit has its own `use` command with pretty simple usage.
+HatSploit modules has their **options** that can be listed using `options` command, each option can be set using `set` command. By invoking `use` command with the module name or number from list you will be able to switch to the specified module. For instance, you can list modules and then select one of them:
 
 ```
-(hsf)> use
-Usage: use <module|number>
-(hfs)>
+(hsf)> modules
+
+Modules (modules):
+
+    Number    Category     Module                                                      Rank      Name
+    ------    --------     ------                                                      ----      ----
+    0         auxiliary    auxiliary/android/checker/check_adb_installation            low       ADB Installation Checker
+    1         auxiliary    auxiliary/apple_ios/checker/jailbroken_or_not               low       Jailbreak Installation Checker
+    2         auxiliary    auxiliary/generic/generator/payload                         low       Generic Payload Generator
+    3         auxiliary    auxiliary/generic/scanner/directory_scanner                 medium    WEB Directory Scanner
+    4         auxiliary    auxiliary/generic/scanner/port_scanner                      low       Port Scanner
+    5         exploit      exploit/android/adb/remote_code_execution                   high      Android ADB Remote Code Execution
+    6         exploit      exploit/apple_ios/safari/webkit_filter_dos                  high      iOS Safari WebKit Filter DoS
+...
+
+(hsf)> use 0
+(hsf: auxiliary: ADB Installation Checker)>
 ```
 
-**NOTE:** You can use the module by its number from `search` or `show` lists.
-
-Also, to get module information, HatSploit uses the `info` command. In this guide, we will use the ` auxiliary/generic/scanner/port_scanner` module as an example.
+Then invoking `options` may help you find option that is not set or misconfigured and `set` might help you to set them:
 
 ```
-(hsf)> info auxiliary/multi/scanner/port_scanner
-[i] Module information:
+(hsf: auxiliary: ADB Installation Checker)> options
  
-         Name: Port Scanner
-       Module: auxiliary/generic/scanner/port_scanner
-      Authors: 
-               Ivan Nikolsky (enty8080) - module developer
-  Description: Scan host for opened ports.
-         Rank: low
+Module Options (auxiliary/android/checker/check_adb_installation):
  
-(hsf)> 
-```
-
-Possible module information can contain these sections:
-
-* `Name` - module name.
-* `Module` - module path.
-* `Authors` - module authors.
-* `Description` - module description.
-* `Rank` - module rank. (low, medium, high)
-
-So, let's use it and scan ports on some target.
-
-```
-(hsf)> use auxiliary/generic/scanner/port_scanner
-(hsf: auxiliary: Port Scanner)>
-```
-
-HatSploit module has options, and they can be set using the `set` command. For getting a list of module options, you can use the `show options` command.
-
-```
-(hsf: auxiliary: Port Scanner)> show options
+    Option    Value    Required    Description     
+    ------    -----    --------    -----------     
+    HOST               yes         Remote host.    
  
-Module Options (auxiliary/generic/scanner/port_scanner):
- 
-    Option    Value      Required    Description       
-    ------    -----      --------    -----------       
-    HOST                 yes         Remote host.      
-    RANGE     0-65535    yes         Ports to scan.    
- 
-(hsf: auxiliary: Port Scanner)> set host 127.0.0.1
+(hsf: auxiliary: ADB Installation Checker)> set host 192.168.1.201
+[i] HOST ==> 192.168.1.201
+(hsf: auxiliary: ADB Installation Checker)>
 ```
 
-**NOTE:** If you want to set a file with values, use `file:<path>`. For example `set host file:/tmp/hosts`.
-
-Set required options and start scanning. For running module HatSploit has the command `run`, also you can run the module in the background with `run -j`.
+Final step is executing the attack, it can be done by using `run` command which simply executes the current module:
 
 ```
-(hsf: auxiliary: Port Scanner)> run
-
-[*] Scanning 127.0.0.1...
-[+] 127.0.0.1/65134 - opened
+(hsf: auxiliary: ADB Installation Checker)> run
+ 
+[*] Checking 192.168.1.201...
+[+] ADB installation found!
 [+] Auxiliary module completed!
-(hsf: auxiliary: Port Scanner)>
+(hsf: auxiliary: ADB Installation Checker)>
 ```
-
-## Modules with Payloads
-
-HatSploit module can contain a payload, for example, to send it to the target after successful exploitation.
-
-Learn about payloads and how to use them in modules here - [[HatSploit Payloads]]
