@@ -1,10 +1,8 @@
 ## About Modules
 
-HatSploit modules are like the weapons. Just imagine a gun, just a regular gun and the HatSploit module represents this gun. It shots to the computer system's vulnerable place with the payload for instance. Modules can be different, for example scanners, exploits, post-exploitation tools. By the way, their main purpose it to provide an arsenal of cybersecurity guns.
+HatSploit modules are like weapons. Just imagine a gun, just a regular gun and the HatSploit module represents this gun. Thats it, module shots to the computer system's vulnerable place. Modules can be different, for example scanners, exploits, post-exploitation tools. By the way, their main purpose is to provide an arsenal of cybersecurity guns.
 
-HatSploit modules can be listed by invoking `modules` command.
-
-HatSploit modules has their **options** that can be listed using `options` command, each option can be set using `set` command. By invoking `use` command with the module name or number from list you will be able to switch to the specified module. For instance, you can list modules and then select one of them:
+You can list modules with `modules` and then select one of them.
 
 ```
 (hsf)> modules
@@ -21,12 +19,16 @@ Modules (modules):
     5         exploit      exploit/android/adb/remote_code_execution                   high      Android ADB Remote Code Execution
     6         exploit      exploit/apple_ios/safari/webkit_filter_dos                  high      iOS Safari WebKit Filter DoS
 ...
+```
 
+By invoking `use` command with the module name or number from list you will be able to switch to the specified module.
+
+```
 (hsf)> use 0
 (hsf: auxiliary: ADB Installation Checker)>
 ```
 
-Then invoking `options` may help you find option that is not set or misconfigured and `set` might help you to set them:
+HatSploit modules have their **options** that can be listed using `options` command, each option can be set using `set` command. So, invoking `options` may help you find option that is not set or misconfigured and `set` might help you to set them:
 
 ```
 (hsf: auxiliary: ADB Installation Checker)> options
