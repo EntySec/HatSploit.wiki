@@ -37,7 +37,7 @@ class HatSploitPlugin(Plugin):
         }
     }
 
-    def run(self):
+    def load(self):
         pass
 ```
 
