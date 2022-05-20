@@ -19,7 +19,6 @@ from hatsploit.lib.payload import Payload
 
 class HatSploitPayload(Payload):
     details = {
-        'Category': "",
         'Name': "",
         'Payload': "",
         'Authors': [
@@ -43,10 +42,7 @@ class HatSploitPayload(Payload):
     }
 
     def run(self):
-        option = self.parse_options(self.options)
-
-        payload = ""
-        return payload
+        return b""
 ```
 
 **NOTE:** `hatsploit.lib.payload` is a part of HatSploit Python API - [[HatSploit Python API]]
@@ -57,8 +53,7 @@ You can remove the `options` section if you do not want your payload to require 
 
 Payload requires these parameters set for [[HatSploit Handler]] to know how to send it to target:
 
-* **Category** - Can be `stager` or `single` [About Payloads](https://github.com/EntySec/HatSploit/wiki/HatSploit-Payloads#about-payloads).
-* **Type** - Can be `one_side`, `reverse_tcp` or `bind_tcp` [About Payloads](https://github.com/EntySec/HatSploit/wiki/HatSploit-Payloads#about-payloads).
+* **Type** - Can be `one_side`, `reverse_tcp` or `bind_tcp` ([About Payloads](https://github.com/EntySec/HatSploit/wiki/HatSploit-Payloads#about-payloads)).
 
 ## About Adding Options
 
@@ -106,9 +101,9 @@ Options requires these values to be set:
     * `float` - Float number.
     * `boolean` - Bool value.
     * `session` - Session.
-* **Required** - Option required or not `True` or `False`.
+* **Required** - Option required or not (`True` or `False`).
 
-**NOTE**: `PAYLOAD`, `LHOST`, `LPORT`, `RBPORT`, `RBHOST`, `RHOST`, `RPORT`, `BPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your payload (you can read more about these reserved options here - [[HatSploit Handler]]).
+**NOTE**: `PAYLOAD`, 'ENCODER', `LHOST`, `LPORT`, `RBPORT`, `RBHOST`, `RHOST`, `RPORT`, `BPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your payload (you can read more about these reserved options here - [[HatSploit Handler]]).
 
 ## Payload Return Parameters
 
@@ -116,10 +111,4 @@ The payload can return just payload single value:
 
 ```python3
 return payload
-```
-
-If you want to specify custom variables in your payload you can use:
-
-```python3
-return payload, {'var1': 1, 'var2': 2}
 ```
