@@ -38,7 +38,7 @@ class HatSploitPlugin(Plugin):
     }
 
     def run(self):
-        # do something on loading stage
+        pass
 ```
 
 **NOTE:** `hatsploit.lib.plugin` is a part of HatSploit Python API - [[HatSploit Python API]]
