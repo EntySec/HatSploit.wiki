@@ -42,7 +42,7 @@ class HatSploitPayload(Payload):
     }
 
     def run(self):
-        return b""
+        pass
 ```
 
 **NOTE:** `hatsploit.lib.payload` is a part of HatSploit Python API - [[HatSploit Python API]]
