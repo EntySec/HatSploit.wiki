@@ -26,7 +26,6 @@ class HatSploitModule(Module):
         ],
         'Description': "",
         'Platform': "",
-        'Targets': {},
         'References': {},
         'Rank': ""
     }
@@ -56,17 +55,21 @@ class HatSploitModule(Module):
         }
     }
 
+    def check(self):
+        pass
+
     def run(self):
-        option = self.parse_options(self.options)
+        pass
 ```
 
 **NOTE:** `hatsploit.lib.module` is a part of HatSploit Python API - [[HatSploit Python API]]
 
 ## Module Rules
 
-You can remove the `payload` section if you do not want your module to contain the payload (for example for the RCE module).
-You can remove the `options` section if you do not want your module to require any options.
-You can remove the `commands` section if you do not want your module to bring new commands to HatSploit main interface.
+* You can remove the `payload` section if you do not want your module to contain the payload (for example for the RCE module).
+* You can remove the `options` section if you do not want your module to require any options.
+* You can remove the `commands` section if you do not want your module to bring new commands to HatSploit main interface.
+* You can remove `check` method if there is nothing to check in module.
 
 ## About Adding Payload
 
@@ -146,7 +149,7 @@ Options requires these values to be set:
     * `float` - Float number.
     * `boolean` - Bool value.
     * `session` - Session.
-* **Required** - Option required or not `True` or `False`.
+* **Required** - Option required or not (`True` or `False`).
 
 **NOTE**: `PAYLOAD`, `LHOST`, `LPORT`, `RBPORT`, `RBHOST`, `RHOST`, `RPORT`, `BPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your module (you can read more about these reserved options here - [[HatSploit Handler]]).
 
