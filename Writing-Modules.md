@@ -26,7 +26,6 @@ class HatSploitModule(Module):
         ],
         'Description': "",
         'Platform': "",
-        'References': {},
         'Rank': ""
     }
 
@@ -151,7 +150,7 @@ Options requires these values to be set:
     * `session` - Session.
 * **Required** - Option required or not (`True` or `False`).
 
-**NOTE**: `PAYLOAD`, `LHOST`, `LPORT`, `RBPORT`, `RBHOST`, `RHOST`, `RPORT`, `BPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your module (you can read more about these reserved options here - [[HatSploit Handler]]).
+**NOTE**: `PAYLOAD`, `ENCODER`, `LHOST`, `LPORT`, `RBPORT`, `RBHOST`, `RHOST`, `RPORT`, `BPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your module (you can read more about these reserved options here - [[HatSploit Handler]]).
 
 ## About Adding Commands
 
