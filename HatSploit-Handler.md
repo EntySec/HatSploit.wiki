@@ -13,8 +13,9 @@ If the payload is set correctly and `BLINDER` contains `no` value, so the handle
 There are HatSploit Handler API for handling sessions, you should include it into your module's code:
 
 ```python
-def module_handle(self, host: str = '', sender, args: dict = {}, concat: str = '', location: str = '',
-                  background: str = '', method: str = '', timeout: int = 10, linemax: int = 100, ensure: bool = False,
+def module_handle(self, host: str = '', sender, args: dict = {}, concat: str = '',
+                  location: str = '', background: str = '', method: str = '',
+                  timeout: int = 10, linemax: int = 100, ensure: bool = False,
                   on_session):
 ```
 
