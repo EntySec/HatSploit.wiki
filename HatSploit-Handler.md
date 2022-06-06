@@ -13,12 +13,22 @@ If the payload is set correctly and `BLINDER` contains `no` value, so the handle
 There are HatSploit Handler API for handling sessions, you should include it into your module's code:
 
 ```python
-def module_handler(self, host=None, sender=None, args=[], concat=None, location=None,
-                   background=None, method=None, timeout=None, linemax=100, ensure=False):
+def module_handle(self, host: str = '', sender, args: dict = {}, concat: str = '', location: str = '',
+                  background: str = '', method: str = '', timeout: int = 10, linemax: int = 100, ensure: bool = False,
+                  on_session):
 ```
 
-* `host` - Remote host (target's host if exist).
-* `sender` - Command sender (function which sends commands to target).
+* `host` - Remote host (leave blank if no host).
+* `sender` - Command sender function (function which sends commands to target).
+* `args` - Command sender function arguments (leave blank if command sender function takes no arguments).
+* `concat` - Shell concat operator (can be `&&`, `;`, etc.) (leave blank to let handler decide).
+* `location` - Location to save the payload.
+* `background` - Shell background operator (can be `&`, etc.) (leave blank to let handler decide).
+* `method` - Post method (can be `echo`, `printf`, `certutil`, etc.) (leave blank to let handler decide).
+* `timeout` - Session waiting timeout.
+* `linemax` - Max command length.
+* `ensure` - Let handler change payload size if it is necessary.
+* `on_session` - Function to execute after session has been opened.
 
 Command sender should be a function that sends commands to the target, for example:
 
@@ -27,23 +37,7 @@ def exploit(self, remote_host, remote_port, command):
     pass
 ```
 
-**NOTE:** `command` should be the last argument.
-
-* `args` - Command sender arguments.
-
-For the sample function below:
-
-```python
-args=[remote_host, remote_port]
-```
-
-* `concat` - Concatenate operator.
-* `location` - Location where the handler can drop executables.
-* `background` - Background operator.
-* `method` - Post method (leave `auto` to make handler detect method automatically).
-* `timeout` - Timeout waiting for the session to open.
-* `linemax` - Length of command.
-* `ensure` - Maximize the size of the payload stage if needed.
+**NOTE:** command field is necessary and should be named `command`.
 
 For example, if the module has payload:
 
@@ -74,6 +68,8 @@ self.module_handler(
     concat="&&",
 
     sender=self.exploit,
-    args=[remote_host]
+    args={
+        'remote_host': remote_host
+    }
 )
 ```
