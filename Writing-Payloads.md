@@ -87,20 +87,7 @@ Options requires these values to be set:
 * **Description** - Option description.
 * **Value** - Default value (if exist).
 * **Type** - Value type, options supports these types:
-    * `None` - Any type.
-    * `mac` - MAC address.
-    * `ip` - Both IPv4 and IPv6 IP addresses.
-    * `ipv4` - IPv4 address.
-    * `ipv6` - IPv6 address.
-    * `ipv4_range` - IPv4 addresses range.
-    * `ipv6_range` - IPv6 addresses range.
-    * `port` - Port.
-    * `port_range` - Ports range.
-    * `number` - Both float and integer numbers.
-    * `integer` - Integer number.
-    * `float` - Float number.
-    * `boolean` - Bool value.
-    * `session` - Session.
+    * `mac`, `ip`, `ipv4`, `ipv6`, `ipv4_cidr`, `ipv6_cidr`, `port`, `port_range`, `number`, `integer`, `float`, `boolean`, `session`
 * **Required** - Option required or not (`True` or `False`).
 
 **NOTE**: `PAYLOAD`, 'ENCODER', `LHOST`, `LPORT`, `RBPORT`, `RBHOST`, `RHOST`, `RPORT`, `BPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your payload (you can read more about these reserved options here - [[HatSploit Handler]]).
