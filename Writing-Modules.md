@@ -102,6 +102,8 @@ Payload requires these values to be set:
     PAYLOAD    unix/generic/netcat_reverse_tcp    yes         Payload to use.
 ```
 
+In case of having `PAYLOAD`, to make module send it to the target system, you should add [[HatSploit Handler]] to your module.
+
 ## About Adding Options
 
 If you want your module to require any options you can add them to `options` variable, you can add unlimited count of options if you want. Options being parsed by `self.parse_options(self.options)`. For example, if you want to add two options:
