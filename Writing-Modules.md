@@ -18,41 +18,44 @@ from hatsploit.lib.module import Module
 
 
 class HatSploitModule(Module):
-    details = {
-        'Name': "",
-        'Module': "",
-        'Authors': [
-            ''
-        ],
-        'Description': "",
-        'Platform': "",
-        'Rank': ""
-    }
+    def __init__(self):
+        super().__init__()
 
-    payload = {
-        'Value': "",
-        'Categories': None,
-        'Architectures': None,
-        'Platforms': None,
-        'Types': None
-    }
-
-    options = {
-        '': {
+        self.details = {
+            'Name': "",
+            'Module': "",
+            'Authors': [
+                ''
+            ],
             'Description': "",
-            'Value': None,
-            'Type': None,
-            'Required': True
+            'Platform': "",
+            'Rank': ""
         }
-    }
 
-    commands = {
-        '': {
-            'Description': "",
-            'Usage': "",
-            'MinArgs': 1
+        self.payload = {
+            'Value': "",
+            'Categories': None,
+            'Architectures': None,
+            'Platforms': None,
+            'Types': None
         }
-    }
+
+        self.options = {
+            '': {
+                'Description': "",
+                'Value': None,
+                'Type': None,
+                'Required': True
+            }
+        }
+
+        self.commands = {
+            '': {
+                'Description': "",
+                'Usage': "",
+                'MinArgs': 1
+            }
+        }
 
     def check(self):
         pass
