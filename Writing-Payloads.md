@@ -18,28 +18,31 @@ from hatsploit.lib.payload import Payload
 
 
 class HatSploitPayload(Payload):
-    details = {
-        'Name': "",
-        'Payload': "",
-        'Authors': [
-            ''
-        ],
-        'Description': "",
-        'Architecture': "",
-        'Platform': "",
-        'Session': None,
-        'Rank': "",
-        'Type': ""
-    }
+    def __init__(self):
+        super().__init__()
 
-    options = {
-        '': {
+        self.details = {
+            'Name': "",
+            'Payload': "",
+            'Authors': [
+                ''
+            ],
             'Description': "",
-            'Value': "",
-            'Type': None,
-            'Required': True
+            'Architecture': "",
+            'Platform': "",
+            'Session': None,
+            'Rank': "",
+            'Type': ""
         }
-    }
+
+        self.options = {
+            '': {
+                'Description': "",
+                'Value': "",
+                'Type': None,
+                'Required': True
+            }
+        }
 
     def run(self):
         pass
