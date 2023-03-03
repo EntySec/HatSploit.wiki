@@ -18,24 +18,27 @@ from hatsploit.lib.plugin import Plugin
 
 
 class HatSploitPlugin(Plugin):
-    details = {
-        'Name': "",
-        'Plugin': "",
-        'Authors': [
-            ''
-        ],
-        'Description': ""
-    }
+    def __init__(self):
+        super().__init__()
 
-    commands = { # add new command
-        '': { # new command category
-            '': { # new command name
-                'Description': "",
-                'Usage': "",
-                'MinArgs': 1
+        self.details = {
+            'Name': "",
+            'Plugin': "",
+            'Authors': [
+                ''
+            ],
+            'Description': ""
+        }
+
+        self.commands = { # add new command
+            '': { # new command category
+                '': { # new command name
+                    'Description': "",
+                    'Usage': "",
+                    'MinArgs': 1
+                }
             }
         }
-    }
 
     def load(self):
         pass
