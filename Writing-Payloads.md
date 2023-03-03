@@ -93,7 +93,13 @@ Options requires these values to be set:
     * `mac`, `ip`, `ipv4`, `ipv6`, `ipv4_cidr`, `ipv6_cidr`, `port`, `port_range`, `number`, `integer`, `float`, `boolean`, `session`
 * **Required** - Option required or not (`True` or `False`).
 
-**NOTE**: `PAYLOAD`, 'ENCODER', `LHOST`, `LPORT`, `RBPORT`, `RBHOST`, `RHOST`, `RPORT`, `BPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your payload (you can read more about these reserved options here - [[HatSploit Handler]]).
+**NOTE**: `PAYLOAD`, `ENCODER`, `LHOST`, `LPORT`, `RBPORT`, `RBHOST`, `RHOST`, `RPORT`, `BPORT` and `BLINDER` options are reserved by HatSploit to set listener and handler, so they will be overwritten if you'll add them to your payload (you can read more about these reserved options here - [[HatSploit Handler]]).
+
+Use `self.handler` to extract `RHOST` and `RPORT` or `RBPORT` and `RBHOST`. Like this:
+
+```
+remote_host = self.handler['RHOST']
+```
 
 ## Payload Return Parameters
 
