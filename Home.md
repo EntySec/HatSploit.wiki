@@ -1,6 +1,6 @@
 <h3 align="center"><img src="https://hatsploit.netlify.app/images/logo-footer.png" alt="logo" height="250px"></h3>
 
-**THIS WIKI IS OUTDATE**
+**THIS WIKI IS OBSOLETE**
 
 Before using HatSploit Framework, learn about it here - [About HatSploit](https://hatsploit.netlify.app)
 
